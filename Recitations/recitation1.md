@@ -42,13 +42,13 @@ $$
 N_5 = 100
 $$
 
-### Quantitative questions -- adress these questions using short answer and mathematical demonstrations 
+### Quantitative questions -- address these questions using short answer and mathematical demonstrations 
 1. Calculate the frequency of allele $\alpha_i$ in years 0 and 5. 
 2. Calculate the frequency of allele $\alpha_j$ in years 0 and 5. 
 3. Calculate the change in allele frequency.
 4. Assess whether you have enough individuals to do a fair comparison between years 0 and 5. Based on this heuristic, would you conclude that the allele frequency changed significantly through time? 
 
-### Analytical questions -- adress these in a short scientific report (approximately ~500 words). Your report should be written as if you were preparing a briefing document for a state environmental agency.
+### Analytical questions -- address these in a short scientific report (approximately ~500 words). Your report should be written as if you were preparing a briefing document for a state environmental agency.
 
 1. What happened?
 2. Could sampling error alone explain the result?
