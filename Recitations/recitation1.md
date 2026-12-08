@@ -51,7 +51,7 @@ $$
 ### Analytical questions -- address these in a short scientific report (approximately ~500 words). Your report should be written as if you were preparing a briefing document for a state environmental agency. Address all questions below:
 
 1. What happened?
-2. Could sampling error alone explain the result?
+2. Could sampling error alone explain the result? Explain why we use binomial sampling to address this question. 
 3. Does the evidence support evolution?
 4. What evolutionary mechanisms could explain the change?
 5. What additional data would strengthen your conclusion?
