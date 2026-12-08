@@ -3,7 +3,7 @@
 
 ## BACKGROUND: The Kestrel River Basin
 
-For decades, a cold-water minnow has thrived in the clear, gravel-bedded reaches of the Kestrel River. Downstream of a quiet bend sits an old, now retired, textile-and-pigment plant, Alderbrook Works, which held industrial effluent in lined settling ponds.
+For decades, a cold-water minnow has thrived in the clear, gravel-bedded reaches of the Lamoille River. Downstream of a quiet bend sits an old, now retired, textile-and-pigment plant, Alderbrook Works, which held industrial effluent in lined settling ponds.
 
 In Year 0, routine spring monitoring recorded a stable, healthy minnow population across three riffle-and-pool reaches below the facility. Sometime between Year 0 and Year 5, heavy spring snowmelt and an aging retaining berm led to a containment breach. By the Year 5 survey, water chemistry downstream showed elevated trace metals and altered dissolved oxygen, though adult dace were still present—and visibly thinner in the heavily impacted reach.
 
