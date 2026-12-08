@@ -22,7 +22,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 
 | Week | Topic | Recitations |
 | :--- | :--- | :--- | 
-| **1** | Chi-square and Binomials | [Recitations 1](https://jcbnunez.github.io/uvm-popgen/Recitations/Recitation1.html) | 
+| **1** | Chi-square and Binomials | [Recitations 1](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation1.html) | 
 
 
 ---
