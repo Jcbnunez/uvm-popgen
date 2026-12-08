@@ -11,6 +11,9 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 
 | Week | Topic | Lecture Notes |
 | :--- | :--- | :--- | 
-| **1** | Introduction & Genetic Variation | [Lecture 1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/01.Introduction.html) | 
+| **1** | Introduction to the Course | [Lecture 1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/01.Introduction.html) | 
+| **2** | Quantifying Genetic Variation | [Lecture 2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/02.0.Quantifying_Genetic_Variation.md) | 
+| **3** | Dynamics of Evolutionary Change | [Lecture 3](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/02.1.Dynamics_of_evolution.md) | 
+| **4** | Fitness and the Euler Lotka Equation | [Lecture 4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/03.1.EulerLotka_Absolute_W.md) | 
 
 ---
