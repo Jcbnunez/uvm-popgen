@@ -46,6 +46,8 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **2.4.4** | Balancing Selection IV | [Lecture 2.4.4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/15.Temporal_Marginal_Overdominance.html) | 
 | **2.5** | Footprints of balancing selection | [Lecture 2.5](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/16.Genomic_footprints_of_balancing_selection.html) | 
 
+---
+
 ### Lectures pt. 3
 
 | Week | Topic | Lecture Notes |
