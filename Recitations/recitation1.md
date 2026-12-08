@@ -1,11 +1,11 @@
 # Kill-Fish cold case!
 
 
-## BACKGROUND: The Kestrel River Basin
+## Background:
 
 For decades, a cold-water minnow has thrived in the clear, gravel-bedded reaches of the Lamoille River. Downstream of a quiet bend sits an old, now retired, textile-and-pigment plant, Alderbrook Works, which held industrial effluent in lined settling ponds.
 
-In Year 0, routine spring monitoring recorded a stable, healthy minnow population across three riffle-and-pool reaches below the facility. Sometime between Year 0 and Year 5, heavy spring snowmelt and an aging retaining berm led to a containment breach. By the Year 5 survey, water chemistry downstream showed elevated trace metals and altered dissolved oxygen, though adult dace were still present—and visibly thinner in the heavily impacted reach.
+In Year 0, routine spring monitoring recorded a stable, healthy minnow population across three riffle-and-pool reaches below the facility. Sometime between Year 0 and Year 5, heavy spring snowmelt and an aging retaining berm led to a containment breach. By the Year 5 survey, water chemistry downstream showed elevated trace metals and altered dissolved oxygen, though adult minnows were still present—and visibly thinner in the heavily impacted reach.
 
 ### The Candidate Locus: $\alpha$ 
 
@@ -13,7 +13,7 @@ Working with genomic screens from museum and archival fin clips alongside fresh 
 
 Fortunately, your agency maintains a routine statewide biomonitoring archive—including fin-clip DNA from Year 0, collected during standard baseline surveys before the containment failure occurred. Following the breach report, your field crew returned to the same river reaches in Year 1 to collect a post-spill sample.Both datasets have been genotyped at candidate locus $\alpha$ (alleles $\alpha_i$ and $\alpha_j$), a gene implicated in cellular ion transport and trace-metal tolerance. Your task is to analyze the Year 0 and Year 1 genotype counts below and determine whether the population shows evidence of evolution—and, if so, what mechanisms could explain the pattern.
 
-### DATA
+### Data
 
 #### YEAR 0 SAMPLE
 
