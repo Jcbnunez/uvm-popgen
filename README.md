@@ -29,7 +29,8 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 
 | Week | Topic | Recitations |
 | :--- | :--- | :--- | 
-| **1** | On binomial sampling | [Recitation 1](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation1.html) | 
+| **1.1R** | On binomial sampling | [Recitation 1](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation1.html) | 
+| **1.2R** | Selection and Dominance | [Recitation 2](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation2.html) | 
 
 ---
 
