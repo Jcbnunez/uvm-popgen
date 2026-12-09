@@ -56,7 +56,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **3.1** | Drift: Wright-Fisher | [Lecture 3.1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/17.WF_model_drift.html) | 
 | **3.2** | Effective Population Size | [Lecture 3.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/18.Effective_population_size.html) | 
 | **3.3** | Drift-Selection Balance | [Lecture 3.3](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/19.drift-selection_equilibrium.html) | 
-| **3.4** | Coalescent Theory | [Lecture 3.4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/20.Coalescent_theory.html) | 
+| **3.4** | Coalescent Theory | [Lecture 3.4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/20.Coalescent_theory_v2.html) | 
 | **3.5** | Demography | [Lecture 3.5](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/21.Demographic_History_in_genomes.html) | 
 
 
