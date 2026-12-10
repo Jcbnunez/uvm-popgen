@@ -111,7 +111,7 @@ for $n_c$, where:
 
 How many chromosomes, and how many fish, would you need? Compare this to what was actually sampled in each year.
 
-b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is is to use a two-sample test of proportions compares the two estimates directly:
+b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is to use a two-sample test of proportions compares the two estimates directly:
 
 $$
 z = \frac{p_5 - p_0}{\sqrt{\bar p\,\bar q\left(\dfrac{1}{2n_0} + \dfrac{1}{2n_5}\right)}}
