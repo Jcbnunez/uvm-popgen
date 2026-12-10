@@ -190,19 +190,6 @@ b. A proposal would raise stocking in Sawmill to $m=0.15$. Calculate the new $q^
 
 c. For $h=0$, how large must $m$ be before $q^*$ reaches 1 and the acid-tolerant allele is lost (**gene swamping**)?
 
-d. **Does dominance matter?** For any $h$, setting $m(1-q)=s\,p\,q\left[h+(1-2h)q\right]$ (migration in, selection out) gives the equilibrium condition
-
-$$
-m=s\,q^*\left[h+(1-2h)q^*\right]
-$$
-
-where:
-
-- $h$ = dominance coefficient of $\alpha_j$ ($w_{ij}=1-hs$)
-- $q^*$ = equilibrium frequency of $\alpha_j$ in the brook
-
-Show that for an additive allele ($h=1/2$), $q^=2m/s$. Calculate $q^$ for Sawmill under $h=1/2$ and compare it to your $h=0$ answer. At what $m$ does swamping occur when $h=1/2$? Explain why a recessive maladaptive allele reaches a **higher** frequency, yet the population can absorb **more** migration before local adaptation is lost. (Hint: where are most $\alpha_j$ copies hiding when $q$ is small?)
-
 ---
 
 # Part D: Linked Selection Near the Acid-Tolerance Gene
