@@ -200,9 +200,6 @@ d. The heterozygote deficit is present **before** the spill as well as after. Wh
 
 e. Recall that fish from three reaches were pooled. Suppose the reaches differ in allele frequency. Explain why pooling them produces fewer heterozygotes than $2pq$ predicts, even if every reach is in Hardy-Weinberg on its own. (This is called the **Wahlund effect**.) Name two other explanations for a heterozygote deficit.
 
->**The Wahlund effect.** When individuals from subpopulations with *different* allele frequencies are pooled into one sample, the pooled sample shows fewer heterozygotes than Hardy-Weinberg predicts. This happens even if every subpopulation is perfectly in Hardy-Weinberg equilibrium. No inbreeding or selection is needed. The deficit is created by how we sampled.
-
-
 f. Question 2a assumed that the two chromosomes inside one fish are independent draws. When $F > 0$ they are not. The variance of $\hat p$ then becomes $\text{Var}(\hat p) = pq(1+F)/2n$. Without recalculating, does this make the change in Question 4b *more* or *less* convincing?
 
 ---

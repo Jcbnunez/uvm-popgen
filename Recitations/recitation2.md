@@ -152,13 +152,6 @@ c. When $\beta_i$ is rare ($p \approx 0$), almost every $\beta_i$ copy is in a h
 
 d. The lecture uses $O_{t+1} = O_t(1+s)$, with a constant $s$. Based on parts b and c, argue whether the multiplier is truly constant across all frequencies. Under what kind of dominance would it be closest to constant?
 
->**Hints**
->
->-  **a.** Write $O_{t+1} = p_{t+1}/q_{t+1}$ using the recursions. What do the numerator and denominator have in common? Think of two companies: if the whole economy shrinks by 10%, does that change which company is gaining market share?
->-  **b.** Imagine you are a single $\beta_i$ allele. What is the chance your partner is another $\beta_i$? A $\beta_j$? Your "average fitness" is a weighted average over the partners you might get.
->-  **c.** If $p = 0.01$, what fraction of $\beta_i$ copies sit in $\beta_i\beta_i$ individuals versus $\beta_i\beta_j$ individuals? (Compare $p^2$ with $2pq$.) Which fitness value does a rare allele actually "experience"? Now ask: what if the allele is recessive ($h = 0$)?
->-  **d.** Plug $p \approx 0$ and $p \approx 1$ into the multiplier. Do you get the same number? Which genotypes control the multiplier at each end? When would those two numbers be (nearly) equal?
-
 ## Question 7: Sweep time from standing variation
 
 The lecture formula for the time between two frequencies is
@@ -180,7 +173,7 @@ $$
 O = \frac{p}{q} = \frac{p}{1-p}
 $$
 
-b. Calculate $t$ for your data. How on will the sweep take?
+b. Calculate $t$ for your data. How long will the sweep take?
 
 ## Question 8: A brand-new resistance mutation
 
@@ -213,7 +206,7 @@ where:
 
 d. Compare your answer to Question 7. The two sweeps have the same $s$, so why does the new mutation take so much longer? What does this say about adaptation from **standing variation** versus **new mutation**?
 
-e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ increased tenfold to 0.20. Express each as a percent change from part d. Looking at the formula, explain why $s$ matters far more than $N$.
+e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ increased tenfold to 0.20. Express each as a percent change from part c. Looking at the formula, explain why $s$ matters far more than $N$.
 
 ---
 
