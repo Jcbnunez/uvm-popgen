@@ -201,7 +201,7 @@ where:
 - $h$ = dominance coefficient of $\alpha_j$ ($w_{ij}=1-hs$)
 - $q^*$ = equilibrium frequency of $\alpha_j$ in the brook
 
-Show that for an additive allele ($h=1/2$), $q^*=2m/s$. Calculate $q^*$ for Sawmill under $h=1/2$ and compare it to your $h=0$ answer. At what $m$ does swamping occur when $h=1/2$? Explain why a recessive maladaptive allele reaches a **higher** frequency, yet the population can absorb **more** migration before local adaptation is lost. (Hint: where are most $\alpha_j$ copies hiding when $q$ is small?)
+Show that for an additive allele ($h=1/2$), $q^=2m/s$. Calculate $q^$ for Sawmill under $h=1/2$ and compare it to your $h=0$ answer. At what $m$ does swamping occur when $h=1/2$? Explain why a recessive maladaptive allele reaches a **higher** frequency, yet the population can absorb **more** migration before local adaptation is lost. (Hint: where are most $\alpha_j$ copies hiding when $q$ is small?)
 
 ---
 
