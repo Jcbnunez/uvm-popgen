@@ -19,7 +19,7 @@ The committee has two questions.
 
 ### **Reproductive performance of each VED1 genotype (untreated):** In Question 1, you will calculate the fitness of each genotype in this table.
 
-| Genotype | Children per parent ($m$) | Survival to reproductive age ($l$) | Absolute fitness ($W=m\times l$) |
+| Genotype | Children per parent ($\mathcal{M}$) | Survival to reproductive age ($\mathcal{L}$) | Absolute fitness ($W=\mathcal{M}\times \mathcal{L}$) |
 |---|---|---|---|
 | A<sub>i</sub>A<sub>i</sub> | 2.0 | 1.00 | |
 | A<sub>i</sub>A<sub>j</sub> (carrier) | 2.0 | 1.00 | |

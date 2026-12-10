@@ -24,7 +24,7 @@ The Vermont Agency of Agriculture has three questions.
 
 ### Life-history and fitness data (sprayed enclosure). In Question 1, you will complete this table.
 
-| Genotype | Mean fecundity ($m$) | Survival to adulthood ($l$) | Absolute fitness ($W = m \times l$) | Relative fitness ($w$) | $s$ |
+| Genotype | Mean fecundity ($\mathcal{M}$) | Survival to adulthood ($\mathcal{L}$) | Absolute fitness ($W = \mathcal{M} \times \mathcal{L}$) | Relative fitness ($w$) | $s$ |
 |---|---|---|---|---|---|
 | $\beta_i\beta_i$ | 1,250 | 0.80 | | | |
 | $\beta_i\beta_j$ | 1,100 | 0.75 | | | |
@@ -38,7 +38,7 @@ The Vermont Agency of Agriculture has three questions.
 
 ## Question 1: Fitness, selection, and dominance
 
-a. Calculate $W = m \times l$ for each genotype. In one or two sentences, explain what $W$ represents biologically, and why $W = m \times l$ is a simplification of the Euler-Lotka equation ($R_0 = \sum l_x m_x$ with $r = 0$). Name one way pyrethroid resistance could violate this simplification (hint: think about development time).
+a. Calculate $W = \mathcal{M} \times \mathcal{L}$ for each genotype. In one or two sentences, explain what $W$ represents biologically, and why $W = \mathcal{M} \times \mathcal{L}$ is a simplification of the Euler-Lotka equation ($R_0 = \sum \mathcal{L}_x \mathcal{M}_x$ with $r = 0$). Name one way pyrethroid resistance could violate this simplification (hint: think about development time).
 
 b. Calculate the relative fitness $w = W/W_{max}$ of each genotype.
 
@@ -218,4 +218,4 @@ e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ 
 2. **How does selection act on sweep speed?** Explain the "compound interest" interpretation of allele odds, why the multiplier changes during a sweep when $h \neq 0.5$, and why adaptation from a rare allele follows a slow–fast–slow trajectory.
 3. **Why does dominance matter here?** Explain how $h$ shapes both the early pace of resistance evolution and the persistence of susceptible alleles hidden in heterozygotes. Use your results from Question 5.
 4. **How do selection strength ($s$) and population size ($N$) shape sweep duration?** Contrast the roles of $1/s$ and $\ln(N)$ for small isolated orchards versus large connected valley populations, and explain why standing variation ($p_0 = 0.25$) produces resistance far faster than a new mutation.
-5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and explain what each resolves. Examples: unlinked loci to separate selection at $\beta$ from drift and demography; sampling sprayed versus unsprayed (organic or refuge) orchards; dose-response fitness assays across spray concentrations; development-time data to test the $W = m \times l$ approximation; multi-season temporal samples.
+5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and explain what each resolves. Examples: unlinked loci to separate selection at $\beta$ from drift and demography; sampling sprayed versus unsprayed (organic or refuge) orchards; dose-response fitness assays across spray concentrations; development-time data to test the $W = \mathcal{M} \times \mathcal{L}$ approximation; multi-season temporal samples.
