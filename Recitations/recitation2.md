@@ -2,65 +2,227 @@
 
 ## Background
 
-Across the Champlain Valley, berry orchards have managed **spotted wing Drosophila** populations using a standard synthetic pyrethroid spray regime. Over the past several growing seasons, growers across multiple valley orchards began reporting elevated late-summer fruit damage despite following standard application schedules.
+Across the Champlain Valley, berry orchards manage **spotted wing Drosophila** (*Drosophila suzukii*) with a standard pyrethroid spray regime. Over the past several growing seasons, growers in multiple orchards have reported rising late-summer fruit damage despite following standard application schedules.
 
-Working with historical pinned specimens from state agricultural extension collections alongside live larvae sampled from sprayed orchards, entomologists identified a candidate biallelic locus, **$\beta$**, with alleles $\beta_i$ and $\beta_j$. Biochemical assays indicate that locus $\beta$ encodes a voltage-gated sodium channel subunit involved in neural membrane stability, a candidate target for insecticide resistance.
+Working with pinned specimens from state agricultural extension collections and live larvae from sprayed orchards, entomologists identified a candidate biallelic locus, **$\beta$**, with alleles $\beta_i$ and $\beta_j$. Locus $\beta$ encodes a subunit of the voltage-gated sodium channel, the protein that carries the nerve impulse and the target site of pyrethroids. Changes in this channel are a classic route to insecticide resistance.
 
-Before intensive spraying resumed across the valley, baseline monitoring estimated the frequency of the resistance-associated allele $\beta_i$ at $p_0 = 0.25$ in a regional effective population of $N = 50,000$ flies (recall flies are diploid!). In a controlled field-enclosure assay under standard spray exposure, researchers measured average fecundity and survival to adulthood across all three genotypes ($x_{\beta ii}$, $x_{\beta ij}$, and $x_{\beta jj}$). Your team has been tasked with modeling how directional selection acts on locus $\beta$, forecasting the pace of resistance evolution, and evaluating how dominance and population size shape the sweep trajectory.
+Before intensive spraying resumed, baseline monitoring estimated the frequency of the resistance-associated allele $\beta_i$ at $p_0 = 0.25$. The regional population is about $N = 50{,}000$ diploid flies. In a field-enclosure assay under standard spray exposure, researchers measured mean lifetime fecundity and survival to adulthood for all three genotypes.
 
----
+The Vermont Agency of Agriculture has three questions.
 
-### Data & Parameters
+1. **How strong is selection, and how is it shared between heterozygotes and homozygotes?**
+2. **How fast will resistance spread** from its current frequency, and how fast could a brand-new resistance mutation spread?
+3. **What controls that speed:** the strength of selection, dominance, or population size?
 
-#### Life-History & Fitness Data (Sprayed Orchard Scenario)
+**Notation.** At locus $\beta$, allele $\beta_i$ (resistant) has frequency $p$ and allele $\beta_j$ (susceptible) has frequency $q = 1-p$. Genotypes are $ii$, $ij$, and $jj$. $W$ is absolute fitness and $w$ is relative fitness. Following lecture, selection coefficients are measured against the favored homozygote, $s_{jj} = 1 - w_{jj}$, and heterozygote fitness is $w_{ij} = 1 - h\,s_{jj}$. $N$ is the census number of diploid individuals.
 
-| Genotype ($x$) | Mean Fecundity ($m$) | Survival ($l$) | Absolute Fitness ($W = m \times l$) |
-| :--- | :---: | :---: | :---: |
-| $\beta_i\beta_i$ | $1,250$ | $0.80$ | $1,000$ |
-| $\beta_i\beta_j$ | $1,100$ | $0.75$ | $825$ |
-| $\beta_j\beta_j$ | $800$ | $0.625$ | $500$ |
-
-Assume a baseline allele frequency of $p_0 = 0.25$ (so $q_0 = 0.75$) and Hardy-Weinberg genotype proportions prior to selection in the current generation.
+**Assumptions.** Random mating, Hardy-Weinberg genotype proportions at birth, selection acting through survival and fecundity within each generation, no mutation or migration (except where stated), and non-overlapping generations. Assume about **14 fly generations per year** in the Champlain Valley.
 
 ---
 
-## Quantitative Questions: Short Answer & Mathematical Demonstrations
+## Data and Parameters
 
-Address these questions using step-by-step mathematical demonstrations.
+### Life-history and fitness data (sprayed enclosure). In Question 1, you will complete this table.
 
-1. **Fitness, Selection, and Dominance Coefficients:**
-   * Calculate the relative fitness ($w$) of each genotype ($\beta_i\beta_i$, $\beta_i\beta_j$, $\beta_j\beta_j$).
-   * Using $\beta_i\beta_i$ as the reference favored homozygote, calculate $s_{jj}$ and the dominance coefficient $h$. What type of dominance relationship does this represent?
+| Genotype | Mean fecundity ($m$) | Survival to adulthood ($l$) | Absolute fitness ($W = m \times l$) | Relative fitness ($w$) | $s$ |
+|---|---|---|---|---|---|
+| $\beta_i\beta_i$ | 1,250 | 0.80 | | | |
+| $\beta_i\beta_j$ | 1,100 | 0.75 | | | |
+| $\beta_j\beta_j$ | 800 | 0.625 | | | |
 
-2. **One Generation of Selection ($\bar{w}$, $p_{t+1}$, and $\Delta p$):**
-   * Starting from $p = 0.25$, calculate mean population fitness ($\bar{w}$).
-   * Calculate the post-selection genotype frequencies ($x_{ii}'$, $x_{ij}'$, $x_{jj}'$), the new allele frequency $p_{t+1}$, and the change in allele frequency $\Delta p = p_{t+1} - p$.
-
-3. **Rate of Selection Across Allele Frequencies ($pq$ vs. Fitness):**
-   * Using the same fitness parameters ($s_{jj}$ and $h$ from Question 1), compare the expected $\Delta p$ if allele $\beta_i$ starts at $p = 0.02$ versus $p = 0.50$. Explain both mathematically and biologically why the rate of change differs.
-
-4. **Odds and Selective Sweep Time:**
-   * Estimate how many generations ($t$) it takes for $\beta_i$ to sweep from $p_0 = 0.25$.
-   * Now suppose a **brand-new beneficial resistance mutation** arises as a single copy in a diploid population of $N = 50,000$ with $s = 0.02$. 
-   * Explain how $t$ changes if population size $N$ increases tenfold to $500,000$ versus if selection $s$ increases tenfold to $0.20$.
+**Population parameters:** $p_0 = 0.25$, $q_0 = 0.75$, $N = 50{,}000$.
 
 ---
 
-## Analytical Questions: Scientific Briefing (~500 Words)
+# Part A: Measuring Selection and Dominance
 
-Write a short scientific report (approximately ~500 words) written as if you were preparing a briefing document for the **Vermont Agency of Agriculture** and regional orchard growers. Address all five questions below:
+## Question 1: Fitness, selection, and dominance
 
-1. **What happened?** Summarize the genotype fitness differences and the predicted short-term allele frequency shift at locus $\beta$ under pyrethroid exposure.
-2. **How does selection act on sweep speed?** Explain the "compound interest" interpretation of allele odds and why adaptation from a rare or new mutation typically follows a slow–fast–slow trajectory.
-3. **Why does dominance matter here?** Explain how the dominance coefficient $h$ shapes both the immediate pace of directional selection and the long-term persistence ("genetic hiding") of alleles in heterozygotes.
-4. **How do selection strength ($s$) and population size ($N$) shape sweep duration?** Contrast the roles of $1/s$ and $\ln(N)$ when forecasting how fast resistance spreads across small isolated orchards versus large interconnected valley populations.
-5. **What additional data would strengthen your conclusion?** Provide **at least three** specific recommendations and explain what each resolves.
+a. Calculate $W = m \times l$ for each genotype. In one or two sentences, explain what $W$ represents biologically, and why $W = m \times l$ is a simplification of the Euler-Lotka equation ($R_0 = \sum l_x m_x$ with $r = 0$). Name one way pyrethroid resistance could violate this simplification (hint: think about development time).
 
-Examples may include:
+b. Calculate the relative fitness $w = W/W_{max}$ of each genotype.
 
-* additional unlinked loci (to separate selection at locus $\beta$ from demography/drift)
-* larger sample sizes across sprayed vs. unsprayed (organic/refuge) orchards
-* direct field fitness and survival assays across spray concentrations
-* environmental and spray-residue measurements
-* multi-generation temporal replicates across growing seasons
+c. Calculate $s_{ij}$ and $s_{jj}$.
 
+d. Calculate the dominance coefficient two ways, and confirm they agree:
+
+$$
+h = \frac{w_{ii} - w_{ij}}{w_{ii} - w_{jj}} \qquad\text{and}\qquad w_{ij} = 1 - h\,s_{jj}
+$$
+
+where:
+
+- $h$ = dominance coefficient: the fraction of the full fitness cost of $jj$ that is expressed in heterozygotes
+- $s_{jj}$ = selection coefficient against the susceptible homozygote
+
+e. Where does the heterozygote fall between the two homozygotes? Is resistance ($\beta_i$) completely dominant, partially dominant, additive, partially recessive, or completely recessive? Explain your answer in terms of what a heterozygous fly experiences when sprayed.
+
+## Question 2: Absolute versus relative fitness
+
+a. Calculate the mean absolute fitness at $p_0$, $\bar W = p^2 W_{ii} + 2pq\,W_{ij} + q^2 W_{jj}$. Is the population growing or shrinking under spraying?
+
+b. Selection equations use relative fitness, $w$. Show that dividing every $W$ by the same constant ($W_{max}$) leaves $p_{t+1}$ unchanged. What biological information is lost when we do this?
+
+---
+
+# Part B: One Generation of Selection
+
+## Question 3: Mean fitness and the next generation
+
+a. Starting from $p = 0.25$, calculate the Hardy-Weinberg genotype frequencies before selection.
+
+b. Calculate mean relative fitness two ways and confirm they agree:
+
+$$
+\bar w = p^2 w_{ii} + 2pq\,w_{ij} + q^2 w_{jj} \qquad\text{and}\qquad \bar w = 1 - 2pq\,h\,s_{jj} - q^2 s_{jj}
+$$
+
+where:
+
+- $\bar w$ = mean relative fitness of the population
+- $p^2$, $2pq$, $q^2$ = genotype frequencies before selection
+
+c. Calculate the post-selection genotype frequencies $x_{ii}' = p^2 w_{ii}/\bar w$, $x_{ij}' = 2pq\,w_{ij}/\bar w$, and $x_{jj}' = q^2 w_{jj}/\bar w$. Check that they sum to 1.
+
+d. Calculate $p_{t+1} = x_{ii}' + \tfrac{1}{2}x_{ij}'$ and $\Delta p = p_{t+1} - p$.
+
+e. Confirm your $\Delta p$ using the rate-of-selection equation with dominance:
+
+$$
+\Delta p = \frac{pq\,s_{jj}\left[ph + q(1-h)\right]}{1 - 2pq\,h\,s_{jj} - q^2 s_{jj}}
+$$
+
+where:
+
+- $pq$ = the amount of genetic variation available to selection
+- $s_{jj}\left[ph + q(1-h)\right]$ = the fitness difference between the two alleles, averaged over the genotypes they occur in
+- the denominator is $\bar w$
+
+---
+
+# Part C: The Rate of Selection Depends on Frequency and Dominance
+
+## Question 4: Rare, common, and nearly fixed
+
+a. Using $s_{jj}$ and $h$ from Question 1, calculate $\Delta p$ at $p = 0.02$, $p = 0.50$, and $p = 0.98$. For each, report $pq$, the bracket $[ph + q(1-h)]$, and $\bar w$ separately.
+
+b. Lecture states that selection is fastest when $p = q = 0.5$, because $pq$ is largest there. Compare your $\Delta p$ at $p = 0.50$ to your $\Delta p$ at $p = 0.25$ from Question 3. Which is larger? Use the three pieces in part (a) to explain why the maximum of $\Delta p$ need not fall at $p = 0.5$ when $h \neq 0.5$ or when selection is strong.
+
+c. Explain, using $pq$, why the trajectory of a sweep is slow, then fast, then slow.
+
+## Question 5: How dominance changes the rate
+
+a. Keep $s_{jj} = 0.5$ and $p = 0.02$. Calculate $\Delta p$ for $h = 0$, $h = 0.5$, and $h = 1$. By what factor does $\Delta p$ differ between $h = 0$ and $h = 1$?
+
+b. When resistance is rare, almost every $\beta_i$ copy is in a heterozygote. Use this fact to explain your answer to part (a).
+
+c. Now consider the other end of the sweep. When $\beta_i$ is common, the rare susceptible allele $\beta_j$ is almost always in heterozygotes. If resistance were completely dominant ($h = 0$), what is the fitness of those heterozygotes relative to $\beta_i\beta_i$? What does this predict about how fast the last $\beta_j$ copies are removed? This is **genetic hiding**.
+
+---
+
+# Part D: How Long Does a Sweep Take?
+
+## Question 6: Why selection acts on odds
+
+Population geneticists sometimes track the **odds** of an allele, $O = p/q$, rather than its frequency, when trying to understand the time it will take to fix. Under selection, the odds change each generation as
+
+$$
+O_{t+1} = O_t \times \frac{p\,w_{ii} + q\,w_{ij}}{p\,w_{ij} + q\,w_{jj}}
+$$
+
+where:
+
+- $O_t = p_t/q_t$ = odds of $\beta_i$ in generation $t$
+- $p\,w_{ii} + q\,w_{ij}$ = average fitness of a $\beta_i$ allele (it pairs with $\beta_i$ with probability $p$ and with $\beta_j$ with probability $q$)
+- $p\,w_{ij} + q\,w_{jj}$ = average fitness of a $\beta_j$ allele
+
+>**Hint: What are allele odds?** Odds compare one allele directly to the other: $O = p/q$ answers "for every copy of $\beta_j$, how many copies of $\beta_i$ are there?"
+>
+>- $p = 0.5$: $O = 1$, the alleles are even (1 to 1).
+>- $p = 0.2$: $O = 0.25$, one $\beta_i$ for every four $\beta_j$.
+>- $p = 0.8$: $O = 4$, four $\beta_i$ for every one $\beta_j$.
+>
+>Frequency is stuck between 0 and 1, so it must slow down as it nears either end. Odds run from 0 to infinity, so they can keep multiplying by the same factor. That is why selection looks simpler on the odds scale: each generation, the head-to-head ratio between the two alleles gets multiplied by how much better one allele does than the other.
+
+a. In your own words, explain why the change in odds depends only on how well each allele does *compared to the other*, and not on how well the population does overall ($\bar w$). Use an analogy if it helps, such as two competing companies in a growing or shrinking economy.
+
+b. Why does the average fitness of a $\beta_i$ allele depend on $p$? Explain biologically what it means for an allele's success to depend on which partner it is paired with.
+
+c. When $\beta_i$ is rare ($p \approx 0$), almost every $\beta_i$ copy is in a heterozygote. Use this idea to argue which genotype's fitness controls the early spread of a new resistance allele. Why does dominance ($h$) matter most at this stage? 
+
+d. The lecture uses $O_{t+1} = O_t(1+s)$, with a constant $s$. Based on parts b and c, argue whether the multiplier is truly constant across all frequencies. Under what kind of dominance would it be closest to constant?
+
+>**Hints**
+>
+>-  **a.** Write $O_{t+1} = p_{t+1}/q_{t+1}$ using the recursions. What do the numerator and denominator have in common? Think of two companies: if the whole economy shrinks by 10%, does that change which company is gaining market share?
+>-  **b.** Imagine you are a single $\beta_i$ allele. What is the chance your partner is another $\beta_i$? A $\beta_j$? Your "average fitness" is a weighted average over the partners you might get.
+>-  **c.** If $p = 0.01$, what fraction of $\beta_i$ copies sit in $\beta_i\beta_i$ individuals versus $\beta_i\beta_j$ individuals? (Compare $p^2$ with $2pq$.) Which fitness value does a rare allele actually "experience"? Now ask: what if the allele is recessive ($h = 0$)?
+>-  **d.** Plug $p \approx 0$ and $p \approx 1$ into the multiplier. Do you get the same number? Which genotypes control the multiplier at each end? When would those two numbers be (nearly) equal?
+
+## Question 7: Sweep time from standing variation
+
+The lecture formula for the time between two frequencies is
+
+$$
+t = \frac{\ln\left(\dfrac{p_1(1-p_0)}{p_0(1-p_1)}\right)}{\ln(1+s)}
+$$
+
+where:
+
+- $t$ = number of generations
+- $p_0$ = starting frequency of $\beta_i$
+- $p_1$ = ending frequency (use $p_1 = 0.99$ as "effectively fixed")
+- $s$ = per-allele selective advantage, assumed constant
+
+a. Calculate the fold change in odds ($O$) needed to go from $p_0 = 0.25$ to $p_1 = 0.99$. Recall that:
+
+$$
+O = \frac{p}{q} = \frac{p}{1-p}
+$$
+
+b. Calculate $t$ for your data. How on will the sweep take?
+
+## Question 8: A brand-new resistance mutation
+
+Now suppose a **new** resistance mutation arises as a **single copy** in a population of $N = 50{,}000$ diploid flies, with additive effects and per-allele advantage $s = 0.02$.
+
+>**Starting from one copy.** A diploid population of $N$ individuals carries $2N$ copies of every gene. A brand-new mutation is just one of those copies, so its starting frequency is
+>
+>$$p_0 = \frac{1}{2N}$$
+>
+>By symmetry, we call the sweep "complete" when only one susceptible copy remains:
+>
+>$$p_{end} = 1 - \frac{1}{2N}$$
+
+a. Calculate $p_0$ and $p_{end}$ for this population. Then calculate the odds $O_0$ and $O_{end}$. (Hint: when $p$ is tiny, $q \approx 1$.) Compare these to the frequencies in Question 7a. Why is this sweep starting from much further "behind"?
+
+b. Show that the fold change in odds needed for the sweep is approximately $(2N)^2$.
+
+c. Calculate $t$ in generations and in years (14 generations per year), using both the exact and the approximate denominator. Does the weak-selection approximation matter here? Recall the two forms of the equation
+
+$$
+t = \frac{2\ln(2N)}{\ln(1+s)} \approx \frac{2\ln(2N)}{s}
+$$
+
+where:
+
+- $t$ = generations to go from one copy to near fixation
+- $2N$ = number of gene copies in the population
+- $s$ = per-allele selective advantage
+- the approximation uses $\ln(1+s) \approx s$ when $s \ll 1$
+
+d. Compare your answer to Question 7. The two sweeps have the same $s$, so why does the new mutation take so much longer? What does this say about adaptation from **standing variation** versus **new mutation**?
+
+e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ increased tenfold to 0.20. Express each as a percent change from part d. Looking at the formula, explain why $s$ matters far more than $N$.
+
+---
+
+## Analytical Questions (about 500 words)
+
+*Write a briefing of about 500 words for the **Vermont Agency of Agriculture** and regional orchard growers. Address each of the following, citing your numbers.*
+
+1. **What happened?** Summarize the genotype fitness differences, $s_{jj}$ and $h$, and the predicted allele frequency shift at locus $\beta$ over the next generation and the next few years.
+2. **How does selection act on sweep speed?** Explain the "compound interest" interpretation of allele odds, why the multiplier changes during a sweep when $h \neq 0.5$, and why adaptation from a rare allele follows a slow–fast–slow trajectory.
+3. **Why does dominance matter here?** Explain how $h$ shapes both the early pace of resistance evolution and the persistence of susceptible alleles hidden in heterozygotes. Use your results from Question 5.
+4. **How do selection strength ($s$) and population size ($N$) shape sweep duration?** Contrast the roles of $1/s$ and $\ln(N)$ for small isolated orchards versus large connected valley populations, and explain why standing variation ($p_0 = 0.25$) produces resistance far faster than a new mutation.
+5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and explain what each resolves. Examples: unlinked loci to separate selection at $\beta$ from drift and demography; sampling sprayed versus unsprayed (organic or refuge) orchards; dose-response fitness assays across spray concentrations; development-time data to test the $W = m \times l$ approximation; multi-season temporal samples.
