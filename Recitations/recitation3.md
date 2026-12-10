@@ -154,7 +154,7 @@ a. Calculate $p_{A_j}$ and $p_{B_j}$ in the mixed sample, then $x_4$ (the A<sub>
 
 b. Calculate $D_{max}$, $D'$, and $r^2$ for the mixed sample.
 
-c. Calculate the PPV,  $P(\text{A}_{j} \mid \text{B}_{j})$ , in the mixed sample. Compare it to the baseline $p_{A_j}$ in the mixed sample, and to the PPV within each community.
+c. Calculate the PPV in the mixed sample. Compare it to the baseline $p_{A_j}$ in the mixed sample, and to the PPV within each community.
 
 d. Is the marker causing, or even biologically related to, the disease in this example? Explain why it still looks informative in the mixed sample.
 
