@@ -1,68 +1,230 @@
-# Kill-Fish cold case!
+# Kill-Fish Cold Case!
 
-## Background:
+## Background
 
-For decades, a cold-water minnow has thrived in the clear, gravel-bedded reaches of the Winooski River. Downstream of a quiet bend sits an old, now retired, textile-and-pigment plant,  Winooski Wonky Works, which held industrial effluent in lined settling ponds.
+For decades, a cold-water minnow has thrived in the clear, gravel-bedded reaches of the Winooski River. Downstream of a quiet bend sits an old, now retired, textile-and-pigment plant, *Winooski Wonky Works*, which held industrial effluent in lined settling ponds.
 
-In Year 0, routine spring monitoring recorded a stable, healthy minnow population across three riffle-and-pool reaches below the facility. Sometime between Year 0 and Year 5, heavy spring snowmelt and an aging retaining berm led to a containment breach. By the Year 5 survey, water chemistry downstream showed elevated trace metals and altered dissolved oxygen, though adult minnows were still present—and visibly thinner in the heavily impacted reach.
+In Year 0, routine spring monitoring recorded a stable, healthy minnow population across **three riffle-and-pool reaches** below the facility. Shortly after the Year 0 survey, heavy spring snowmelt and an aging retaining berm led to a containment breach. By the Year 5 survey, water chemistry downstream showed elevated trace metals and altered dissolved oxygen. Adult minnows were still present, but visibly thinner in the most heavily impacted reach.
 
-### The Candidate Locus: $\alpha$ 
+Your agency maintains a statewide biomonitoring archive that includes fin-clip DNA from the Year 0 baseline survey, collected before the breach. In Year 5 your field crew returned to the same three reaches and collected a new sample. In both years, fish from the three reaches were **pooled** into a single sample before genotyping.
 
-Working with genomic screens from museum and archival fin clips alongside fresh field samples, researchers focused on a single biallelic locus, $\alpha$, with variants $\alpha_i$ and $\alpha_j$. Early biochemical assays suggest locus $\alpha$ encodes a transmembrane transport protein involved in cellular ion balance and oxidative stress response, plausible, though unproven, territory for differential survival when water quality shifts.
+Researchers genotyped both samples at a single biallelic candidate locus, $\alpha$. Biochemical assays suggest $\alpha$ encodes a transmembrane transport protein involved in ion balance and the oxidative stress response. This is plausible, but unproven, territory for differential survival when water quality shifts.
 
-Fortunately, your agency maintains a routine statewide biomonitoring archive, including fin-clip DNA from Year 0, collected during standard baseline surveys before the containment failure occurred. Following the breach report, your field crew returned to the same river reaches in Year 1 to collect a post-spill sample.Both datasets have been genotyped at candidate locus $\alpha$ (alleles $\alpha_i$ and $\alpha_j$), a gene implicated in cellular ion transport and trace-metal tolerance. Your task is to analyze the Year 0 and Year 1 genotype counts below and determine whether the population shows evidence of evolution, and, if so, what mechanisms could explain the pattern.
+The agency has two questions.
 
-### Data
+1. **Did the population change?** Is the difference between Year 0 and Year 5 larger than sampling error alone would produce?
+2. **If it changed, why?** Is the change evidence of evolution, and if so, which mechanisms could explain it?
 
-#### YEAR 0 SAMPLE
+**Notation.** At locus $\alpha$, allele $\alpha_i$ has frequency $p$ and allele $\alpha_j$ has frequency $q = 1 - p$. Genotype counts are $x_{ii}$, $x_{ij}$, and $x_{jj}$. The number of individuals sampled is $n$, so the number of chromosomes sampled is $2n$. Subscripts 0 and 5 refer to the survey year.
 
-| Genotype | Count |
-|-----------|-------|
-| $x_{ii}$ | 8 |
-| $x_{ij}$ | 14 |
-| $x_{jj}$ | 28 |
+**Assumptions.** This minnow matures in about one year, so treat one year as one generation. Years 0 to 5 therefore span $t = 5$ generations.
 
-Total sampled individuals:
+---
+
+## Data
+
+| Genotype | Year 0 count | Year 5 count |
+|---|---|---|
+| $\alpha_i\alpha_i$ ($x_{ii}$) | 8 | 22 |
+| $\alpha_i\alpha_j$ ($x_{ij}$) | 14 | 38 |
+| $\alpha_j\alpha_j$ ($x_{jj}$) | 28 | 40 |
+| **Total individuals ($n$)** | **50** | **100** |
+
+---
+
+# Part A: Estimating Allele Frequencies
+
+## Question 1: From genotypes to alleles
+
+a. Starting from the fact that each $\alpha_i\alpha_i$ individual carries two copies of $\alpha_i$ and each $\alpha_i\alpha_j$ individual carries one, show that the allele frequency estimate from counts is
 
 $$
-N_0 = 50
+p = \frac{2x_{ii} + x_{ij}}{2n}
 $$
 
-#### YEAR 5 SAMPLE
+where:
 
-| Genotype | Count |
-|-----------|-------|
-| $x_{ii}$ | 22 |
-| $x_{ij}$ | 38 |
-| $x_{jj}$ | 40 |
+- $p$ = frequency of allele $\alpha_i$
+- $x_{ii}$, $x_{ij}$ = counts of $\alpha_i\alpha_i$ and $\alpha_i\alpha_j$ individuals
+- $n$ = number of individuals sampled, so $2n$ = number of chromosomes sampled
 
-Total sampled individuals:
+b. Calculate $p_0$, $q_0$, $p_5$, and $q_5$. Check that $p + q = 1$ in each year.
+
+c. Calculate the observed change, $\Delta p = p_5 - p_0$, and the average change per generation, $\Delta p / t$.
+
+---
+
+# Part B: Is the Change Larger than Sampling Error?
+
+>**Sampling error versus evolution.** Your samples are not the population. Even if the true allele frequency never changed, two samples drawn from the same population would give slightly different estimates. Before asking *why* $p$ changed, you must show that the change is larger than this sampling noise. A change that sampling error can explain is not biologically interesting (yet).
+
+## Question 2: Why the binomial?
+
+a. Each chromosome you sample either carries $\alpha_i$ (with probability $p$) or does not (with probability $q$). Explain why the number of $\alpha_i$ copies in a sample of $2n$ chromosomes follows a binomial distribution. Which assumption about how chromosomes are sampled does this require?
+
+b.  The uncertainty in an allele frequency estimate is measured by its standard error:
+
+$$SE(\hat p)=\sqrt{\frac{pq}{2n}}$$
+
+where:
+
+-   $p$, $q$ = estimated frequencies of $\alpha_i$ and $\alpha_j$
+-   $n$ = number of individuals sampled, so $2n$ = number of chromosomes sampled
+
+1.  Calculate $SE(\hat p_0)$ and $SE(\hat p_5)$. Which year's estimate is more precise, and why?
+2.  Imagine the Year 0 crew had sampled 200 fish instead of 50, with the same $p_0$. Recalculate $SE(\hat p_0)$. By what factor did quadrupling the sampling effort reduce the error? What does this tell a manager planning a field budget?
+3.  Compare your observed $\Delta p$ from Question 1c with the two SEs. Does the change look large or small relative to the sampling noise in each estimate?
+4.  Without calculating, would $SE$ be larger for a locus with $p=0.5$ or with $p=0.05$, given the same $n$? Explain in a sentence what this means for monitoring rare alleles.
+
+## Question 3: Confidence intervals
+
+The 95% confidence interval for an allele frequency is
 
 $$
-N_5 = 100
+CI = \hat p \pm \gamma\sqrt{\frac{\hat p\,\hat q}{2n}}
 $$
 
-### Quantitative questions -- address these questions using short answer and mathematical demonstrations 
-1. Calculate the frequency of allele $\alpha_i$ in years 0 and 5. 
-2. Calculate the frequency of allele $\alpha_j$ in years 0 and 5. 
-3. Calculate the change in allele frequency.
-4. Assess whether you have enough individuals to do a fair comparison between years 0 and 5. Based on this heuristic, would you conclude that the allele frequency changed significantly through time? 
+where:
 
-### Analytical questions -- address these in a short scientific report (approximately ~500 words). Your report should be written as if you were preparing a briefing document for a state environmental agency. Address all questions below:
+- $\gamma$ = critical value of the normal distribution ($\gamma = 1.96$ for 95%)
+- $2n$ = number of chromosomes sampled
 
-1. What happened?
-2. Could sampling error alone explain the result? Explain why we use binomial sampling to address this question. 
-3. Does the evidence support evolution?
-4. What evolutionary mechanisms could explain the change?
-5. What additional data would strengthen your conclusion?
+a. Calculate the 95% CI for $p_0$ and for $p_5$.
 
-Provide at least three specific recommendations.
+b. Using the heuristic from lecture, does $p_5$ fall outside the CI of $p_0$? Does $p_0$ fall outside the CI of $p_5$?
 
-Examples may include:
+c. Do the two intervals overlap? Explain why "$p_5$ is outside the CI of $p_0$" and "the two CIs do not overlap" are different questions. Which one ignores the sampling error in Year 5?
 
-- additional loci
-- larger sample sizes
-- environmental measurements
-- fitness data
-- temporal replicates
+## Question 4: Was the study big enough?
 
+a. Using the sample-size heuristic from lecture (CI width equal to the change you want to detect), solve
+
+$$
+2\gamma\sqrt{\frac{p(1-p)}{n_c}} = \Delta p
+$$
+
+for $n_c$, where:
+
+- $n_c$ = number of chromosomes needed per sample
+- $p$ = baseline allele frequency ($p_0$)
+- $\Delta p$ = change you want to detect (use your answer from Question 1c)
+
+How many chromosomes, and how many fish, would you need? Compare this to what was actually sampled in each year.
+
+b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is is to use a two-sample test of proportions compares the two estimates directly:
+
+$$
+z = \frac{p_5 - p_0}{\sqrt{\bar p\,\bar q\left(\dfrac{1}{2n_0} + \dfrac{1}{2n_5}\right)}}
+$$
+
+where:
+
+- $\bar p$ = pooled frequency of $\alpha_i$ across both samples (total $\alpha_i$ copies divided by total chromosomes), and $\bar q = 1 - \bar p$
+- $2n_0$, $2n_5$ = chromosomes sampled in Year 0 and Year 5
+- $|z| > 1.96$ means the difference is significant at the 5% level (two-sided)
+
+Calculate $\bar p$ and $z$. Is the change significant at $\alpha = 0.05$? Approximately what is the P-value?
+
+c. Compare your conclusions from Question 3b, Question 3c, and Question 4b. Do they agree? Which would you report to the agency, and why?
+
+---
+
+# Part C: Are the Samples in Hardy-Weinberg Equilibrium?
+
+## Question 5: Testing the null model
+
+a. Using $p_0$ and $p_5$, calculate the expected genotype **counts** under Hardy-Weinberg ($np^2$, $2npq$, $nq^2$) for each year.
+
+b. Compare observed and expected counts with a chi-square test:
+
+$$
+\chi^2 = \sum_{\text{genotypes}} \frac{(O - E)^2}{E}
+$$
+
+where:
+
+- $O$ = observed genotype count
+- $E$ = expected genotype count under Hardy-Weinberg
+- degrees of freedom = 3 genotypes $-$ 1 (counts sum to $n$) $-$ 1 (allele frequency estimated from the data) $= 1$
+- the critical value at $\alpha = 0.05$ with 1 df is 3.84
+
+Is either year out of Hardy-Weinberg equilibrium? (Note: one expected count in Year 0 is below 5. What does that imply about trusting the chi-square approximation?)
+
+c. Calculate the observed heterozygosity $H_{obs} = x_{ij}/n$ and expected heterozygosity $H_{exp} = 2pq$ for each year. Then calculate
+
+$$
+F = 1 - \frac{H_{obs}}{H_{exp}}
+$$
+
+where:
+
+- $F$ = proportional heterozygote deficit ($F > 0$ means fewer heterozygotes than expected; $F < 0$ means more)
+- $H_{obs}$ = observed fraction of heterozygotes
+- $H_{exp}$ = fraction expected under Hardy-Weinberg
+
+
+>**The heterozygote deficit, $F$.** Hardy-Weinberg predicts how many heterozygotes a randomly mating population should have. $F$ measures how far the observed count falls short of that prediction:
+>
+>$$F = 1-\frac{H_{obs}}{H_{exp}}$$
+>
+>where:
+>
+>- $H_{obs} = x_{ij}/n$ = observed proportion of heterozygotes
+>- $H_{exp} = 2pq$ = proportion expected under Hardy-Weinberg
+>
+>**Reading $F$:**
+>
+>- $F=0$: heterozygotes are at Hardy-Weinberg expectation.
+>- $F>0$: too few heterozygotes.
+>- $F<0$: too many heterozygotes, as under heterozygote advantage or with negative assortative mating.
+>
+>**Why might $F>0$?** Different processes leave the same signature:
+>
+>- *Inbreeding:* relatives mate, so offspring often inherit two copies of the same allele.
+>- *Population structure (Wahlund effect):* pooling subpopulations that differ in $p$ creates an apparent deficit, even if each one is in Hardy-Weinberg equilibrium.
+>- *Assortative mating:* like genotypes mate with like.
+>- *Technical artifacts:* null alleles or allele dropout make heterozygotes look like homozygotes.
+>
+>**Key point.** $F$ tells you *that* genotypes are out of Hardy-Weinberg proportions, not *why*. The study design has to rule out explanations. Before blaming selection or inbreeding, ask how the sample was collected.
+>
+>**How biologists use $F$.**
+>
+>- *Conservation:* in small captive or fragmented populations, rising $F$ flags inbreeding, which exposes recessive deleterious alleles (inbreeding depression). Managers use it to choose breeding pairs and decide when to translocate individuals.
+>- *Detecting hidden structure:* a deficit in a pooled sample is often the first hint that "one population" is really several. This is the bridge to $F_{ST}$ later in the course.
+>- *Mating systems:* plant biologists use $F$ to estimate selfing rates. At equilibrium, $F = \frac{S}{2-S}$, where $S$ = selfing rate.
+>- *Data quality:* labs check $F$ locus by locus. A single locus with a large deficit while others look normal usually points to a genotyping problem, not biology.
+
+
+
+d. The heterozygote deficit is present **before** the spill as well as after. What does that tell you about whether the deficit was caused by the spill?
+
+e. Recall that fish from three reaches were pooled. Suppose the reaches differ in allele frequency. Explain why pooling them produces fewer heterozygotes than $2pq$ predicts, even if every reach is in Hardy-Weinberg on its own. (This is called the **Wahlund effect**.) Name two other explanations for a heterozygote deficit.
+
+>**The Wahlund effect.** When individuals from subpopulations with *different* allele frequencies are pooled into one sample, the pooled sample shows fewer heterozygotes than Hardy-Weinberg predicts. This happens even if every subpopulation is perfectly in Hardy-Weinberg equilibrium. No inbreeding or selection is needed. The deficit is created by how we sampled.
+
+
+f. Question 2a assumed that the two chromosomes inside one fish are independent draws. When $F > 0$ they are not. The variance of $\hat p$ then becomes $\text{Var}(\hat p) = pq(1+F)/2n$. Without recalculating, does this make the change in Question 4b *more* or *less* convincing?
+
+---
+
+# Part D: What Could Cause the Change?
+
+## Question 6: Sampling error is not the same as drift
+
+a. Sampling error and genetic drift are both "random", but they are different processes. In one sentence each, define them. Which one would disappear if you genotyped every fish in the river?
+
+b. If the change is real (not sampling error), list the evolutionary forces from lecture that could change $p$ in five generations. For each, state one observation that would support it and one that would argue against it. Consider at least: natural selection, genetic drift, and migration (for example, fish moving in from upstream reaches that were not exposed).
+
+c. A change in $p$ at a single locus could reflect selection on that locus, or a population-wide process (drift, bottleneck, migration) that changes every locus. Explain how genotyping many unlinked, presumably neutral loci in the same fish would help tell these apart.
+
+---
+
+## Analytical Questions (about 500 words)
+
+*Write a briefing of about 500 words for the state environmental agency. Address each of the following, citing your numbers from Parts A to D.*
+
+1. **What happened?** Summarize the allele frequency estimates, their uncertainty, and the change between Year 0 and Year 5.
+2. **Could sampling error alone explain the result?** Explain why we model allele sampling as binomial, what your confidence intervals and formal test show, and why the CI heuristic and the formal test can disagree.
+3. **Does the evidence support evolution?** Be precise about what "evolution" means here (a change in allele frequency in the population, not in the sample), and state your level of confidence.
+4. **What evolutionary mechanisms could explain the change?** Discuss at least two, and explain why a heterozygote deficit present in *both* years points to population structure or sampling design rather than to the spill.
+5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and say what each would resolve. Examples: genotyping each reach separately; larger samples (use your answer to Question 4a); many neutral loci; water-chemistry measurements per reach; survival or condition data by genotype; additional sampling years.
