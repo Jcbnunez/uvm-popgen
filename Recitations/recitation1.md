@@ -15,7 +15,7 @@ The agency has two questions.
 1. **Did the population change?** Is the difference between Year 0 and Year 5 larger than sampling error alone would produce?
 2. **If it changed, why?** Is the change evidence of evolution, and if so, which mechanisms could explain it?
 
-**Notation.** At locus $\alpha$, allele $\alpha_i$ has frequency $p$ and allele $\alpha_j$ has frequency $q = 1 - p$. Genotype counts are $x_{ii}$, $x_{ij}$, and $x_{jj}$. The number of individuals sampled is $n$, so the number of chromosomes sampled is $2n$. Subscripts 0 and 5 refer to the survey year.
+**Notation.** At locus $\alpha$, allele $\alpha_i$ has frequency $p$ and allele $\alpha_j$ has frequency $q = 1 - p$. Genotype counts are $N_{ii}$, $N_{ij}$, and $N_{jj}$. The number of individuals sampled is $n$, so the number of chromosomes sampled is $2n$. Subscripts 0 and 5 refer to the survey year.
 
 **Assumptions.** This minnow matures in about one year, so treat one year as one generation. Years 0 to 5 therefore span $t = 5$ generations.
 
@@ -25,9 +25,9 @@ The agency has two questions.
 
 | Genotype | Year 0 count | Year 5 count |
 |---|---|---|
-| $\alpha_i\alpha_i$ ($x_{ii}$) | 8 | 22 |
-| $\alpha_i\alpha_j$ ($x_{ij}$) | 14 | 38 |
-| $\alpha_j\alpha_j$ ($x_{jj}$) | 28 | 40 |
+| $\alpha_i\alpha_i$ ($N_{ii}$) | 8 | 22 |
+| $\alpha_i\alpha_j$ ($N_{ij}$) | 14 | 38 |
+| $\alpha_j\alpha_j$ ($N_{jj}$) | 28 | 40 |
 | **Total individuals ($n$)** | **50** | **100** |
 
 ---
@@ -39,13 +39,13 @@ The agency has two questions.
 a. Starting from the fact that each $\alpha_i\alpha_i$ individual carries two copies of $\alpha_i$ and each $\alpha_i\alpha_j$ individual carries one, show that the allele frequency estimate from counts is
 
 $$
-p = \frac{2x_{ii} + x_{ij}}{2n}
+p = \frac{2N_{ii} + N_{ij}}{2n}
 $$
 
 where:
 
 - $p$ = frequency of allele $\alpha_i$
-- $x_{ii}$, $x_{ij}$ = counts of $\alpha_i\alpha_i$ and $\alpha_i\alpha_j$ individuals
+- $N_{ii}$, $N_{ij}$ = counts of $\alpha_i\alpha_i$ and $\alpha_i\alpha_j$ individuals
 - $n$ = number of individuals sampled, so $2n$ = number of chromosomes sampled
 
 b. Calculate $p_0$, $q_0$, $p_5$, and $q_5$. Check that $p + q = 1$ in each year.
@@ -111,7 +111,7 @@ for $n_c$, where:
 
 How many chromosomes, and how many fish, would you need? Compare this to what was actually sampled in each year.
 
-b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is to use a two-sample test of proportions compares the two estimates directly:
+b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is is to use a two-sample test of proportions compares the two estimates directly:
 
 $$
 z = \frac{p_5 - p_0}{\sqrt{\bar p\,\bar q\left(\dfrac{1}{2n_0} + \dfrac{1}{2n_5}\right)}}
@@ -150,7 +150,7 @@ where:
 
 Is either year out of Hardy-Weinberg equilibrium? (Note: one expected count in Year 0 is below 5. What does that imply about trusting the chi-square approximation?)
 
-c. Calculate the observed heterozygosity $H_{obs} = x_{ij}/n$ and expected heterozygosity $H_{exp} = 2pq$ for each year. Then calculate
+c. Calculate the observed heterozygosity $H_{obs} = N_{ij}/n$ and expected heterozygosity $H_{exp} = 2pq$ for each year. Then calculate
 
 $$
 F = 1 - \frac{H_{obs}}{H_{exp}}
@@ -169,7 +169,7 @@ where:
 >
 >where:
 >
->- $H_{obs} = x_{ij}/n$ = observed proportion of heterozygotes
+>- $H_{obs} = N_{ij}/n$ = observed proportion of heterozygotes
 >- $H_{exp} = 2pq$ = proportion expected under Hardy-Weinberg
 >
 >**Reading $F$:**
