@@ -67,4 +67,12 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **3.4** | Coalescent Theory | [Lecture 3.4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/20.Coalescent_theory_v2.html) | 
 | **3.5** | Demography | [Lecture 3.5](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam3/21.Demographic_History_in_genomes.html) | 
 
+### Recitations pt. 3
+
+| Week | Topic | Recitations |
+| :--- | :--- | :--- | 
+| **3.1R** | Genetic Drift | [Recitation 3.1](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation6.html) | 
+| **3.2R** | Genetic Drift | [Recitation 3.2](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation7.html) | 
+| **3.3R** | Genetic Drift | [Recitation 3.3](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation8.html) | 
+
 
