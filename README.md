@@ -16,7 +16,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **1.1** | Introduction to the Course | [Lecture 1.1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/01.Introduction.html) | 
 | **1.2** | Quantifying Genetic Variation | [Lecture 1.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/02.0.Quantifying_Genetic_Variation.html) | 
 | **1.3** | Dynamics of Evolutionary Change | [Lecture 1.3](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/02.1.Dynamics_of_evolution.html) | 
-| **1.4** | Fitness and the Euler Lotka Equation | [Lecture 4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/03.1.EulerLotka_Absolute_W.html) | 
+| **1.4** | Fitness and the Euler Lotka Equation | [Lecture 1.4](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/03.1.EulerLotka_Absolute_W.html) | 
 | **1.5.1** | Positive Selection I | [Lecture 1.5.1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/04.0.selection.html) | 
 | **1.5.2** | Positive Selection II | [Lecture 1.5.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/04.1.rate_of_selection.html) | 
 | **1.5.3** | Positive Selection III | [Lecture 1.5.3](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam1/04.2.time_to_fixation.html) | 
