@@ -53,6 +53,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | Week | Topic | Recitations |
 | :--- | :--- | :--- | 
 | **2.1R** | Migration and Linkage | [Recitation 2.1](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation4.html) | 
+| **2.2R** | Balancing Selection| [Recitation 2.2](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation5.html) | 
 
 ---
 
