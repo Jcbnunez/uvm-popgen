@@ -40,7 +40,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | Week | Topic | Lecture Notes |
 | :--- | :--- | :--- | 
 | **2.1** | Linked Selection | [Lecture 2.1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/09.linked_selection.html) | 
-| **2.2** | Gene Flow | [Lecture 2.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/010.Gene_Flow.html) | 
+| **2.2** | Gene Flow | [Lecture 2.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/10.Gene_Flow.html) | 
 | **2.3** | Migration Selection | [Lecture 2.3](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/11.migration-selection-balance.html) | 
 | **2.4.1** | Balancing Selection I | [Lecture 2.4.1](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/12.True_Overdominance.html) | 
 | **2.4.2** | Balancing Selection II | [Lecture 2.4.2](https://jcbnunez.github.io/uvm-popgen/Lectures/Exam2/13.time_to_equilibrium.html) | 
