@@ -160,6 +160,8 @@ where:
 
 (Lecture 19's rule of thumb, $2N_e|hs|\approx1$, marks the same boundary to within a factor of 2. For a rough boundary that difference does not matter.)
 
+**Caution.** This formula counts only selection on heterozygotes. It is accurate when $h$ is near 0.5 and becomes a rough approximation as $h$ moves away from 0.5. When $h=0$ it gives $S=0$ and $R=1$, but selection still acts on the $ii$ homozygotes once the allele drifts up, so the allele is weakly selected, not neutral (Questions 5d and 6c).
+
 a. **Graph it.** Calculate $R$ for $S=-5,-2,-1,-0.5,0.5,1,2,5,10$. At $S=0$ the formula gives $0/0$, but $R\to1$ (try $S=0.001$ on your calculator). Plot $R$ against $S$ from $-5$ to $10$, and draw a horizontal dashed line at $R=1$.
 
 b. Shade the region $-1<S<1$. In this "nearly neutral zone," how different is $R$ from 1? What does this mean for a slightly deleterious allele?
@@ -172,13 +174,13 @@ d. **Argue it.** $S$ contains $N_e$ but not $hs$ alone. Explain why the **same m
 
 Biologists suspect that many loci carry mildly deleterious alleles that reduce embryo survival. Consider one such allele with $s=-0.04$ and $h=0.25$, so that heterozygous embryos are 1% less likely to hatch.
 
-a. Calculate $S$ and $R$ for this allele in Kansas ($N_e=5000$), in Illinois in 1970 ($N_e=400$), and in Illinois in the 1980s ($N_e\approx14$). In which population does it behave like a neutral allele?
+a. Calculate $S$ and $R$ for this allele in Kansas ($N_e=5000$), in Illinois in 1970 ($N_e=400$), and in Illinois in the 1980s ($N_e\approx14$). In which population does it behave like a neutral allele? (With $h=0.25$ these values of $R$ are approximate. That does not change the comparison.)
 
 b. **Graph it.** On one graph with $N_e$ on a log-scale x-axis from 1 to 10,000, plot $|S|$ for three alleles: $hs=-0.001$, $-0.01$, and $-0.05$. Draw a horizontal line at $|S|=1$. For each allele, read off the $N_e$ below which it enters the nearly neutral zone. Mark the Kansas and the 1980s Illinois values of $N_e$ on the x-axis.
 
-c. **Argue it.** In Kansas, alleles like this one arise by mutation and are almost always removed by selection. In Illinois in the 1980s, they arise and drift up or down almost as if they were neutral, and some of them fix. Each one costs only about 1% of hatching. Explain how this could add up to the drop in hatching success from 91% to 56%. (Hint: think about many loci at once.)
+c. **Argue it.** In Kansas, alleles like this one are kept rare by selection. Illinois started the 1970s carrying many of them at low frequency, at many loci. In the 1980s they drift up or down almost as if they were neutral, and some of them become common. Each one costs only about 1% of hatching in heterozygotes. Explain how this could add up to the drop in hatching success from 91% to 56% in only about 10 generations. Why does this drop come mainly from alleles that were **already present** in 1970, not from new mutations? (Hints: think about many loci at once. A new neutral mutation takes about $4N_e$ generations to fix by drift. How many generations is that for $N_e\approx14$?)
 
-d. **Argue it.** Now consider a **fully recessive** deleterious allele ($h=0$, $s=-0.5$). When it is rare, it is almost always in heterozygotes. What is $S$? Is this allele hidden from selection in Kansas too? In a small population, homozygotes become more common because relatives mate with each other. Explain why this means small populations face two problems: weak selection against mildly harmful alleles (this question) and exposure of hidden recessive ones (inbreeding depression).
+d. **Argue it.** Now consider a **fully recessive** deleterious allele ($h=0$, $s=-0.5$). When it is rare, it is almost always in heterozygotes. What is $S$? While it is rare, is this allele hidden from selection in Kansas too? Is it still hidden once it becomes common enough to appear in $ii$ homozygotes? In a small population, homozygotes become more common because relatives mate with each other. Explain why this means small populations face two problems: weak selection against mildly harmful alleles (this question) and exposure of hidden recessive ones (inbreeding depression).
 
 e. **Argue it.** Hatching success fell, but the population did not go extinct right away. Why does natural selection not simply restore hatching success? (Hint: what is $S$ for each individual allele?)
 
@@ -190,7 +192,7 @@ a. Calculate $S$ and $R$ for this beneficial mutation in Kansas and in 1980s Ill
 
 b. **Argue it.** In which population does the resistance allele behave almost like a neutral allele? What does this mean for a small population facing a new parasite?
 
-c. **Argue it.** Now suppose the resistance allele is **recessive** ($h=0$). What is $S$ when the allele is rare, in **both** populations? Explain the Haldane sieve in your own words, and say why recessive beneficial alleles are at a disadvantage even in Kansas.
+c. **Argue it.** Now suppose the resistance allele is **recessive** ($h=0$). What is $S$ when the allele is rare, in **both** populations? The formula then gives $R=1$, but this is too pessimistic: once the allele drifts up, $ii$ homozygotes appear and selection favors them. A more exact calculation gives $R\approx23$ in Kansas and $R\approx1.4$ in Illinois. Compare these with your dominant result. Explain the Haldane sieve in your own words, and say why recessive beneficial alleles are at a disadvantage even in Kansas, and why a small population almost cannot use them at all.
 
 d. **Argue it.** Kansas also produces many more new mutations each generation than Illinois (about $2N\mu$ copies). Combine this with your answer to (a) to explain why large populations adapt faster for two separate reasons.
 

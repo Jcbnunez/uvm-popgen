@@ -4,7 +4,7 @@
 
 Warfarin was the first modern rat poison. It blocks the enzyme encoded by the gene **VKORC1**, which recycles vitamin K. Without recycled vitamin K, blood cannot clot, and a rat that eats warfarin bait dies of internal bleeding a few days later. Within a decade of its introduction, Norway rats (*Rattus norvegicus*) in several farming regions had evolved resistance, and resistance alleles at VKORC1 are now known from rat populations around the world.
 
-Resistance has a price. The resistance allele changes the enzyme so that warfarin binds it poorly, but the altered enzyme also recycles vitamin K poorly. Rats with **two** resistance alleles are protected from the poison but need far more vitamin K than a normal diet provides, so many of them suffer bleeding problems even without poison. Rats with **one** resistance allele get most of the protection and pay little of the cost.
+Resistance has a price. The resistance allele changes the enzyme so that warfarin binds it poorly, but the altered enzyme also recycles vitamin K poorly. Rats with **two** resistance alleles are protected from the poison but need far more vitamin K than a normal diet provides, so many of them suffer bleeding problems even without poison. Rats with **one** resistance allele are protected from the poison and pay little or none of the vitamin K cost.
 
 The **Three Rivers Grain Cooperative** runs a cluster of grain elevators and feed barns that have been baited continuously with warfarin. Barn managers report that baiting "worked great for a few years, then stopped working, but it never stopped working completely." The cooperative's pest-management team has three questions.
 
@@ -40,7 +40,7 @@ The **Three Rivers Grain Cooperative** runs a cluster of grain elevators and fee
 
 - Before baiting began, the resistance allele was rare: $q_0=0.01$.
 - Baiting has run continuously for **10 years** (about 30 generations).
-- A trapping survey this year genotyped 600 rats: 270 $ii$, 270 $ij$, 60 $jj$.
+- A trapping survey this year genotyped 600 adult rats: 239 $ii$, 329 $ij$, 32 $jj$.
 
 ### Computer simulation of baited barns, starting from $q_0=0.01$
 
@@ -127,13 +127,13 @@ where:
 
 a. Calculate $p_{eq}$ and $q_{eq}$ for baited barns. Does it match the zero crossing on your graph from Question 3?
 
-b. Use the trapping survey to estimate $q$ today. Are genotype frequencies close to Hardy-Weinberg proportions? Is the population at equilibrium?
+b. Use the trapping survey to estimate $q$ today. Compare the observed genotype counts with Hardy-Weinberg expectations. Which genotype is over-represented? (Hint: these rats were trapped as adults, after selection had acted in their generation. Which genotypes did the bait and vitamin K deficiency remove?) Is the population at equilibrium?
 
 c. Notice that $q_{eq}$ is set by the cost to the **other** homozygote. In one or two sentences, explain why a stronger poison (a larger $s_{ii}$) leads to **more** resistance alleles at equilibrium, not fewer.
 
 d. **Graph it.** Plot $q_{eq}$ (y-axis, 0 to 1) against $s_{ii}$ (x-axis, 0 to 1), holding $s_{jj}=0.6$. Calculate at least five points. Then add a second curve for $s_{jj}=0.3$. Describe how the cost of resistance changes the curve.
 
-e. Show that doubling **both** $s_{ii}$ and $s_{jj}$ leaves $q_{eq}$ unchanged. What, then, does the equilibrium actually depend on?
+e. Show that multiplying **both** $s_{ii}$ and $s_{jj}$ by the same factor $c$ leaves $q_{eq}$ unchanged. Check it by halving both baited-barn values. What, then, does the equilibrium actually depend on?
 
 ## Question 5: The cost of keeping both alleles
 
@@ -148,7 +148,7 @@ $$
 where:
 
 - $\bar w_{eq}$ = mean fitness at the balanced equilibrium
-- $\frac{s_{ii}s_{jj}}{s_{ii}+s_{jj}}$ = the fitness lost each generation because homozygotes keep being produced (the **segregational load**)
+- $\frac{s_{ii}s_{jj}}{s_{ii}+s_{jj}}$ = the fitness lost each generation because homozygotes keep being produced (the **segregation load**)
 
 Calculate $\bar w_{eq}$ for baited barns. What fraction of potential offspring is lost each generation?
 
@@ -196,7 +196,7 @@ c. **Graph it.** On one set of axes, plot $q_t$ against $t$ (0 to 30 generations
 
 d. Where do the two curves agree, and where do they disagree? From the simulation table, how many generations did it actually take to get within 0.01 of equilibrium? Is your answer from (b) an over- or underestimate?
 
-e. **Argue it.** The decay factor was derived for a population **near** equilibrium. Our rats started far away, with resistance at 1%. Explain why the early generations are slower than $\lambda$ predicts. (Hint: look back at Question 3d. Early on, what limits $\Delta q$: the strength of selection, or the number of $j$ copies?) Would the approximation work better or worse for a population that started at $q_0=0.25$?
+e. **Argue it.** The decay factor was derived for a population **near** equilibrium. Our rats started far away, with resistance at 1%. Explain why the early generations are slower than $\lambda$ predicts. (Hint: look back at Question 3d. Early on, what limits $\Delta q$: the strength of selection, or the number of $j$ copies?) Would the approximation work better or worse for a population that started at $q_0=0.25$? (Lecture 13's sickle-cell example went the other way: there the approximation overestimated the time. Which way it errs depends on where the population starts.)
 
 ## Question 7: Time to fixation versus time to equilibrium
 
@@ -225,7 +225,7 @@ a. **Weaker bait.** A low-dose bait cuts the cost to susceptible rats in half ($
 
 b. **Stronger bait.** A high-dose bait raises $s_{ii}$ to 0.60. Calculate $q_{eq}$ and $\lambda$.
 
-c. Use (a), (b), and Question 4e to argue: does the **strength** of selection determine **where** the population ends up, **how fast** it gets there, or both? (Hint: what happens to $\lambda$ when you double both $s_{ii}$ and $s_{jj}$?)
+c. Use (a), (b), and Question 4e to argue: does the **strength** of selection determine **where** the population ends up, **how fast** it gets there, or both? (Hint: what happens to $\lambda$ when you halve both $s_{ii}$ and $s_{jj}$?)
 
 d. **Stop baiting.** Use your unbaited fitnesses from Question 1c. Is there still an internal equilibrium? What happens to $q$ over time? Would you expect resistance to disappear quickly or slowly? (Hint: recitation 2 on recessive alleles. When $q$ is small, where are most $j$ copies hiding?)
 
@@ -242,6 +242,6 @@ e. **Argue it.** A manager proposes alternating years of baiting and no baiting.
 1. **Why hasn't resistance taken over?** Explain heterozygote advantage in plain language using your fitness table, and explain why the rare allele is always favored.
 2. **Where will resistance settle?** Report $q_{eq}$, compare it to the trapping survey, and explain what the equilibrium depends on.
 3. **How fast?** Report $\lambda$, your estimated and simulated times to equilibrium in generations and years, and explain why the approximation was off for a population that started with rare resistance.
-4. **What does the population pay?** Report the segregational load and explain why it can't be eliminated while both alleles remain.
+4. **What does the population pay?** Report the segregation load and explain why it can't be eliminated while both alleles remain.
 5. **What should the cooperative do?** Compare the weaker bait, stronger bait, and no-bait scenarios. Explain why a stronger poison increases the equilibrium frequency of resistance.
 6. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: genotype trapped rats every year to track $q$ through time; measure survival of each genotype in unbaited barns to confirm the cost of resistance; test whether heterozygote survival on bait is truly equal to $jj$; sample rats from neighboring farms to check whether migration is bringing in $i$ or $j$; test alternative poisons to which $j$ gives no protection.)

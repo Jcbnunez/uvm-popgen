@@ -17,7 +17,7 @@ The **Champlain Basin Lamprey Working Group** has three questions.
 2. **What should the genealogies look like** under each hypothesis, and what do the data show?
 3. **What should we do?** If the lampreys are invaders, closing the canal route and aiming for eradication makes sense. If they are native, the goal is long-term suppression, and the canal is irrelevant.
 
-**Notation.** $N$ is the census number of adults and $N_e$ is the effective population size. A diploid population has $2N_e$ gene copies at a locus. $n$ is the number of gene copies we sample, and $k$ is the number of lineages remaining at some point as we trace the sample back in time. $\mu$ is the mutation rate per generation. At a segregating site, call the ancestral allele $i$ and the derived (mutant) allele $j$.
+**Notation.** $N$ is the census number of adults and $N_e$ is the effective population size. A diploid population has $2N_e$ gene copies at a locus. $n$ is the number of gene copies we sample, and $k$ is the number of lineages remaining at some point as we trace the sample back in time. $\mu$ is the mutation rate per generation. At a segregating site, call the ancestral allele $i$ and the derived (mutant) allele $j$. In Question 7, $c$ counts how many sampled copies carry $j$ (the SFS class). This is **not** the $c$ used for the coalescence probability in lecture 20; here that probability is always written $1/2N_e$.
 
 **Assumptions.** Take one lamprey generation as about **6 years** (several years as larvae, one or two as parasites). That makes the canal about **33 generations** old and the end of the Champlain Sea about **1,700 generations** ago. Assume neutrality and no recombination within each locus. All numbers are illustrative.
 
@@ -34,8 +34,8 @@ Twenty unlinked nuclear loci, each 800 base pairs long (16,000 bp in total), wer
 | Nucleotide diversity per site, $\pi$ | 0.0039 | 0.0020 |
 | Average pairwise differences, summed over 20 loci | 62.2 | 32.3 |
 | Segregating sites $S$, summed over 20 loci | 200 | 80 |
-| Loci where Champlain has an allele not seen in the Atlantic sample | | 16 of 20 |
-| Loci where all Champlain copies form their own cluster on the gene tree | | 7 of 20 |
+| Loci where Champlain has an allele not seen in the 10 Atlantic copies | | 9 of 20 |
+| Loci where all 10 Champlain copies form their own cluster on the gene tree | | 4 of 20 |
 | Loci with a positive $\pi-\theta_W$ (see Question 7) | 4 of 20 | 17 of 20 |
 
 ### Site frequency spectrum (number of segregating sites where the derived allele $j$ is carried by $c$ of the 10 sampled copies)
@@ -225,13 +225,20 @@ where:
 - $t$ = generations back to the branch point (when Champlain was founded or cut off)
 - $N_e$ = effective size of the Champlain population since then
 
-a. **Graph it.** Plot this probability against $t$ from 0 to 3,000 generations for $N_e=1{,}000$ and $N_e=5{,}000$. Mark $t=33$ and $t=1{,}700$. Read off the probability under the canal hypothesis ($N_e=5{,}000$, $t=33$) and the native hypothesis ($N_e=1{,}000$, $t=1{,}700$).
+a. **Graph it.** Plot this probability against $t$ from 0 to 3,000 generations for $N_e=1{,}000$ and $N_e=5{,}000$. Mark $t=33$ and $t=1{,}700$. Read off the probability under the canal hypothesis ($N_e=5{,}000$, $t=33$) and the native hypothesis ($N_e=1{,}000$, $t=1{,}700$). Then calculate it for a canal population that stayed as small as Question 3 requires ($N_e\approx25$, $t=33$).
 
 b. **Draw it.** For each hypothesis, sketch the pipes and draw a plausible genealogy of three Champlain copies (C1 to C3) and three Atlantic copies (A1 to A3) inside them. Under which hypothesis do the Champlain copies tend to cluster together on the gene tree?
 
-c. **Argue it.** An allele found only in Champlain needs a mutation on a branch that lies entirely inside the Champlain pipe. Under the canal hypothesis, those branches add up to at most about $10\times33=330$ generations per locus. Use the per-locus mutation rate to estimate how many Champlain-only mutations to expect across all 20 loci. Compare with the data (16 of 20 loci have Champlain-only alleles). Which hypothesis is favored?
+c. **Argue it: missing, or new?** An allele that truly arose in Champlain needs a mutation on a branch that lies entirely inside the Champlain pipe. With 10 sampled copies, those branches add up to at most $10\times t$ generations per locus.
 
-d. **Argue it.** A skeptic points out that Champlain copies cluster together at only 7 of 20 loci. "If Champlain lampreys had been isolated for 10,000 years, they would cluster at every locus." Use your answer to (a) to respond. (Hint: what happens to the lineages that have not coalesced by the branch point?)
+   - Using the per-locus mutation rate, calculate the most Champlain-born mutations you could expect across all 20 loci under the canal hypothesis ($t=33$) and under the native hypothesis ($t=1{,}700$). (The native number is a generous upper bound, because lineages merge inside the pipe.)
+   - The data show a Champlain allele not seen in the Atlantic sample at 9 of 20 loci. Can new mutations explain that under either hypothesis?
+   - Where else could those alleles come from? (Hint: about half the Atlantic segregating sites are singletons. How many of the Atlantic's rare alleles would a sample of only 10 Atlantic copies miss?)
+   - What sample would you need before "not seen in the Atlantic" could be read as "arose in Champlain"?
+
+d. **Argue it.** A skeptic points out that all 10 Champlain copies cluster together at only 4 of 20 loci. "If Champlain lampreys had been isolated for 10,000 years, they would cluster at every locus." Use your answer to (a) to respond. Your probability in (a) is for **two** copies. Should the chance that **all ten** copies merge inside Champlain be higher or lower? (Hint: what happens to the lineages that have not coalesced by the branch point?)
+
+e. **Argue it.** Under the canal hypothesis with $N_e=5{,}000$, how often would all ten Champlain copies cluster? Now use your probability for $N_e\approx25$ from (a). Can clustering alone rule out a canal founding by a very small population? If not, what is the strongest remaining argument against it? (Hint: compare $N_e\approx25$ with the spawner counts.)
 
 ## Question 7: The shape of the tree and the site frequency spectrum
 
@@ -256,11 +263,11 @@ c. Compare the average pairwise differences with your $\theta_W$ from Question 5
 
 d. **Argue it.** The Atlantic coast was recolonized after the glaciers retreated. Is the Atlantic SFS consistent with that history? Which of your three trees does Champlain resemble?
 
-e. **Argue it.** Both a small native population and a recent canal founding event could make Champlain look bottlenecked in the SFS. Which line of evidence, the SFS, the amount of diversity (Question 3), or the Champlain-only alleles (Question 6), best separates the two hypotheses? Why?
+e. **Argue it.** Both a small native population and a recent canal founding event could make Champlain look bottlenecked in the SFS. Which line of evidence, the SFS, the amount of diversity together with the spawner counts (Question 3), or gene-tree clustering (Question 6), best separates the two hypotheses? Why are the alleles "not seen in the Atlantic sample" weak evidence about when Champlain was founded (Question 6c)?
 
 f. **Argue it.** Balancing selection (lecture 16) also produces a positive $D$. Champlain shows a positive $\pi-\theta_W$ at 17 of 20 loci. Is this more likely to reflect demography or selection? (Hint: does demography affect one locus or the whole genome?)
 
-> **Diversity is the shadow of a hidden tree.** Every gene copy in a Champlain lamprey traces back through a genealogy that merges at a rate of $1/2N_e$ per pair per generation. A population founded 200 years ago from a large source keeps nearly all of the source's diversity, its genealogies run straight back into the source, and it has almost no time to make alleles of its own. A population cut off for 10,000 years at modest size has had time to merge many of its lineages, lose diversity, and accumulate private mutations, though not enough time for every locus to sort completely. Reading many independent loci, not one tree, is what lets geneticists tell these histories apart.
+> **Diversity is the shadow of a hidden tree.** Every gene copy in a Champlain lamprey traces back through a genealogy that merges at a rate of $1/2N_e$ per pair per generation. A population founded 200 years ago from a large source keeps nearly all of the source's diversity and its genealogies run straight back into the source. To lose half its diversity in 200 years, it would have to keep an effective size of only about 25 the whole time. A population cut off for 10,000 years at modest size has had time to merge many of its lineages, lose diversity, and begin to sort into their own clusters, though not enough time for every locus to sort completely. Reading many independent loci, not one tree, is what lets geneticists tell these histories apart.
 
 ---
 
@@ -270,7 +277,7 @@ f. **Argue it.** Balancing selection (lecture 16) also produces a positive $D$. 
 
 1. **How deep are lamprey genealogies?** Report $N_e$ and $E[T_2]$ for the Atlantic population in years, and explain why most of the genealogy of any lamprey is older than either hypothesized event.
 2. **Can the canal explain the lost diversity?** Report the $N_e$ the canal hypothesis would require, and say whether it is plausible.
-3. **What do the genealogies show?** Summarize the evidence from Champlain-only alleles and gene-tree clustering, and explain why incomplete clustering does not rule out the native hypothesis.
+3. **What do the genealogies show?** Summarize the evidence from gene-tree clustering, explain why incomplete clustering does not rule out the native hypothesis, and explain why alleles "not seen in the Atlantic sample" say little about where they arose.
 4. **What does the site frequency spectrum add?** Describe the SFS and the sign of $\pi-\theta_W$ in each population, and what kind of history each suggests.
 5. **Native or invader?** State your conclusion, how confident you are, and which line of evidence is strongest.
 6. **What should the group do?** Explain what your conclusion means for closing the canal route and for the goal of eradication versus suppression.

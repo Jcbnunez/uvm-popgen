@@ -15,17 +15,7 @@ The regional **Rattlesnake Recovery Team** has genotyped both dens and wants to 
 2. **Can the dens recover on their own?** Will new mutations eventually replace what was lost?
 3. **What should we do?** Options include protecting the dens and waiting for numbers to grow, head-starting newborns, building a tunnel under the highway, or moving snakes between dens.
 
-**Notation.** At a neutral microsatellite or SNP locus, allele $i$ has frequency $p$ and allele $j$ has frequency $q=1-p$. Genotypes are $ii$, $ij$, and $jj$. $H$ is heterozygosity, the probability that two randomly drawn gene copies differ. $N$ is the number of breeding adults, so each generation samples $2N$ gene copies. Treat each den as an ideal Wright-Fisher population of size $N$. (Later in lecture 18 we will see why real populations need a corrected size, $N$.)
-
-> **Side note: What are microsatellites?**
-> Microsatellites (also called short tandem repeats, or STRs) are short DNA motifs of 1–6 bp repeated in tandem, for example (CA)(CA)(CA)… Alleles differ in **how many repeats** they carry, such as (CA)₁₂ vs (CA)₁₅, so they are scored by fragment length.
->
-> They are popular in conservation genetics for three reasons:
-> - **High mutation rate.** μ ≈ 10⁻⁴ to 10⁻³ per locus per generation, compared with about 10⁻⁸ per base pair for point mutations. The polymerase "slips" during replication and adds or removes a repeat unit.
-> - **Many alleles per locus**, so heterozygosity H is often 0.6–0.9. That gives plenty of signal for detecting drift.
-> - **Mostly neutral**, because most sit in noncoding DNA. This makes them good markers for drift and gene flow rather than selection.
->
-> **One caveat:** they mutate mostly by ±1 repeat (the *stepwise mutation model*), so the same length can arise twice independently. Mutation-drift balance under the infinite-alleles model therefore slightly overestimates H_eq for microsatellites.
+**Notation.** At a neutral microsatellite or SNP locus, allele $i$ has frequency $p$ and allele $j$ has frequency $q=1-p$. Genotypes are $ii$, $ij$, and $jj$. $H$ is heterozygosity, the probability that two randomly drawn gene copies differ. $N$ is the number of breeding adults, so each generation samples $2N$ gene copies. Treat each den as an ideal Wright-Fisher population of size $N$. (The breeding biology above, with a few males fathering most litters and females breeding only every 3 to 4 years, means real dens drift faster than their head count suggests. Lecture 18 replaces $N$ with the effective size $N_e$ to correct for this, and recitation 7 takes it up. For now, ignore it.)
 
 **Assumptions.** The loci are neutral (no selection). There is no migration between dens since 1962. Mutation matters only in Question 6. Generation time is about **12 years**, so the highway has isolated the dens for roughly **5 generations**. All numbers are illustrative.
 
@@ -57,10 +47,10 @@ Microsatellite mutation rate: $\mu \approx 5\times10^{-4}$ per locus per generat
 
 ## Question 1: Drift by hand
 
-Each group is a tiny den of snakes.
+Work in groups. Each group is a tiny den of snakes.
 
 - Put **10 slips** of paper in a cup, 5 marked $i$ and 5 marked $j$. This is a den of $N=5$ snakes, or $2N=10$ gene copies, with $p_0=0.5$.
-- Draw a slip, record it, and **put it back**. Do this 10 times. The 10 recorded slips are the next generation's gene copies.
+- Draw a slip, record it, and **put it back**. Do this $2N$ times (10 draws for $2N=10$, 20 draws for $2N=20$). The recorded slips are the next generation's gene copies.
 - Refill the cup so that it matches the new generation, and repeat for 10 generations or until one allele is gone.
 - Half the groups use $2N=10$. The other half use $2N=20$ (10 $i$ and 10 $j$).
 
@@ -72,7 +62,7 @@ c. At generation 5, which set of trajectories is more spread out? Connect this t
 
 d. Calculate the class average of $p$ at generations 0, 5, and 10. Does it change much? What does this tell you about the **direction** of drift?
 
-e. What fraction of dens fixed allele $i$, and what fraction lost it? Compare this with the lecture's result that $P_{\text{fix}}=p_0$.
+e. Many dens, especially the $2N=20$ ones, will still be drifting after 10 generations. Among the dens that **did** reach $p=0$ or $p=1$, what fraction fixed allele $i$, and what fraction lost it? Compare this with the lecture's result that $P_{\text{fix}}=p_0$.
 
 f. Once a den hits $p=0$ or $p=1$, can it ever leave? What would have to be added to the model for it to leave?
 
@@ -101,7 +91,7 @@ b. At what $p$ is drift strongest? Why is it zero at $p=0$ and $p=1$?
 
 c. Raising $N$ from 8 to 40 is a 5-fold increase. By how much does the SD shrink? (Hint: the SD involves a square root.)
 
-d. **Argue it.** Suppose a variant at $p=0.5$ is favored by weak selection that would raise its frequency by about 0.005 per generation. Compare this with the drift SD in each den and in the reference population ($N\approx2000$). In which population would you expect selection to be visible, and in which would chance hide it? (Lecture 19 makes this comparison precise.)
+d. **Argue it.** Suppose a variant at $p=0.5$ is favored by weak selection that would raise its frequency by about 0.005 per generation. Compare this with the one-generation drift SD in each den and in the reference population ($N\approx2000$). Then think over **20 generations**: selection adds about 0.005 every generation, so its total effect grows in a straight line, while the drift SD after $t$ generations is $\sqrt{\text{Var}(p_t)}$ (Question 5), which grows much more slowly and levels off. In which population would you expect selection to be visible over 20 generations, and in which would chance hide it? (Lecture 19 makes this comparison precise.)
 
 ## Question 3: Which copy wins?
 
@@ -147,7 +137,7 @@ where:
 
 b. **Graph it.** Starting from $H_0=0.70$, calculate $H_t$ at $t=0, 5, 10, 20, 40$ generations for $N=8$, $N=40$, and $N=2000$. Plot all three curves on one graph, with generations on the x-axis. Add a second x-axis in years.
 
-c. A useful approximation is $H_t\approx e^{-t/2N}H_0$, which gives a **half-life** for heterozygosity of
+c. A useful approximation is $H_t\approx H_0e^{-t/2N}$, which gives a **half-life** for heterozygosity of
 
 $$
 t_{1/2}\approx 2N\ln 2\approx 1.39\,N
@@ -170,7 +160,7 @@ where:
 - $H_t/H_0$ = fraction of heterozygosity remaining after $t$ generations
 - $(H_t/H_0)^{1/t}$ = fraction remaining per generation
 
-or try values of $N$ until $H_5$ matches. Do your estimates agree with the number of breeding adults the team counted?
+or try values of $N$ until $H_5$ matches. Do your estimates agree with the number of breeding adults the team counted? (In a real den, with the breeding biology described in the Background, expect the estimate to come out **smaller** than the count. Here the numbers are idealized.)
 
 e. **Argue it.** The recursion predicts the **average** loss of heterozygosity. At a single locus in a single den, $H$ can bounce up or down from one generation to the next. Why did the team average over 12 loci before estimating $N$? (Hint: think back to Question 1. Is one group's trajectory a good estimate of what the class did on average?)
 
@@ -221,23 +211,23 @@ a. **Graph it.** For the reference population ($N=2000$, $\mu=5\times10^{-4}$), 
 b. At equilibrium,
 
 $$
-H_{eq}=\frac{4N\mu}{1+4N\mu}
+\hat H=\frac{4N\mu}{1+4N\mu}
 $$
 
 where:
 
-- $H_{eq}$ = heterozygosity at mutation-drift balance
+- $\hat H$ = heterozygosity at mutation-drift balance
 - $4N\mu$ = the population mutation parameter, often written $\theta$: the balance between mutation input and drift loss
 
-**Graph it.** Plot $H_{eq}$ against $4N\mu$ for $4N\mu=0.01, 0.1, 0.5, 1, 2, 5, 10, 100$. Use a log scale on the x-axis. Where on the curve is $H_{eq}$ most sensitive to changes in $N$? Where is it insensitive?
+**Graph it.** Plot $\hat H$ against $4N\mu$ for $4N\mu=0.01, 0.1, 0.5, 1, 2, 5, 10, 100$. Use a log scale on the x-axis. Where on the curve is $\hat H$ most sensitive to changes in $N$? Where is it insensitive?
 
 c. Assume the reference population is at equilibrium with $H=0.80$. Rearrange to find $4N\mu$, then estimate its $N$.
 
-d. Calculate $H_{eq}$ for Slate Hollow ($N\approx8$). Is mutation going to rescue this den?
+d. Calculate $\hat H$ for Slate Hollow ($N\approx8$). Is mutation going to rescue this den?
 
-e. **Argue it.** Even with **no** drift at all, mutation adds at most about $2\mu\approx0.001$ to $H$ per generation. Roughly how many generations, and years, would it take mutation alone to raise Slate Hollow from 0.51 back to 0.70? What does this imply about how lost variation is regained in practice?
+e. **Argue it.** Even with **no** drift at all, mutation adds $2\mu(1-H)$ to $H$ per generation, which is **at most** $2\mu\approx0.001$ (and only about half that at $H=0.51$). Using the upper bound of 0.001, roughly how many generations, and years, would it take mutation alone to raise Slate Hollow from 0.51 back to 0.70? Is your answer an overestimate or an underestimate of the true time? What does this imply about how lost variation is regained in practice?
 
-f. **Argue it.** This model assumes every mutation creates a brand-new allele, which is reasonable for microsatellites with many length variants. A SNP usually has only two alleles. What is the largest $H=2pq$ a two-allele locus can reach? Why can't the equation above be used unchanged for a single two-allele SNP?
+f. **Argue it.** This model (the infinite-alleles model) assumes every mutation creates a brand-new allele. For microsatellites it is only an approximation: they mutate by gaining or losing one repeat, so a new mutation often recreates a length that already exists, and the true $\hat H$ for a given $N$ is somewhat lower. A SNP usually has only two alleles. What is the largest $H=2pq$ a two-allele locus can reach? Why can't the equation above be used unchanged for a single two-allele SNP?
 
 > **Drift never stops, even when the killing does.** The bounties ended decades ago, yet Slate Hollow keeps losing heterozygosity. Every generation, the next generation's genes are a small sample of the current one, and a small sample loses alleles by chance. Drift has no preferred direction, but it is relentless: each generation it removes the fraction $1/2N$ of the heterozygosity that remains, and every neutral allele is eventually fixed or lost. Mutation pushes back, but at microsatellite rates it would take thousands of years to rebuild what a small den loses in a few generations, and in a den of 8 breeders the balance point is almost no variation at all. Once a den is small and isolated, the only fast way to restore variation is to bring new gene copies in. That is the logic behind genetic rescue, the approach that restored heterozygosity in Florida panthers and Isle Royale wolves.
 
@@ -250,6 +240,6 @@ f. **Argue it.** This model assumes every mutation creates a brand-new allele, w
 1. **Why is variation still being lost?** Explain genetic drift in plain language, and why it is stronger at Slate Hollow than at Bald Ledge.
 2. **Is the loss consistent with drift alone?** Report your estimates of $N$ from heterozygosity, and explain why the shift at locus Ch7 does not require selection.
 3. **How fast?** Report the half-life of heterozygosity at each den in generations and years.
-4. **Can the dens recover on their own?** Use mutation-drift balance to report $H_{eq}$ for each den and the reference population, and explain over what time scale mutation could restore lost variation.
+4. **Can the dens recover on their own?** Use mutation-drift balance to report $\hat H$ for each den and the reference population, and explain over what time scale mutation could restore lost variation.
 5. **What should the team do?** Compare the four options. Which ones slow the loss of variation by raising $N$, and which ones add new gene copies? Note any risks of translocation (for example, moving disease, or moving snakes adapted to other dens).
 6. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: count breeding adults every year; re-sample $H$ every generation to check the drift prediction; genotype both dens at many more loci to compare divergence across the genome; radio-track snakes near the highway to confirm that none cross; screen candidate translocated snakes for disease.)

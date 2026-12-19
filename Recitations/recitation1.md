@@ -74,7 +74,7 @@ where:
 1.  Calculate $SE(\hat p_0)$ and $SE(\hat p_5)$. Which year's estimate is more precise, and why?
 2.  Imagine the Year 0 crew had sampled 200 fish instead of 50, with the same $p_0$. Recalculate $SE(\hat p_0)$. By what factor did quadrupling the sampling effort reduce the error? What does this tell a manager planning a field budget?
 3.  Compare your observed $\Delta p$ from Question 1c with the two SEs. Does the change look large or small relative to the sampling noise in each estimate?
-4.  Without calculating, would $SE$ be larger for a locus with $p=0.5$ or with $p=0.05$, given the same $n$? Explain in a sentence what this means for monitoring rare alleles.
+4.  Without calculating, would $SE$ be larger for a locus with $p=0.5$ or with $p=0.05$, given the same $n$? Then compare $SE$ with $p$ itself: which locus has the larger *relative* error, $SE/\hat p$? Explain in a sentence what this means for monitoring rare alleles.
 
 ## Question 3: Confidence intervals
 
@@ -91,27 +91,28 @@ where:
 
 a. Calculate the 95% CI for $p_0$ and for $p_5$.
 
-b. Using the heuristic from lecture, does $p_5$ fall outside the CI of $p_0$? Does $p_0$ fall outside the CI of $p_5$?
+b. A common shortcut asks whether one year's estimate falls outside the other year's CI. Does $p_5$ fall outside the CI of $p_0$? Does $p_0$ fall outside the CI of $p_5$? (This shortcut is *not* the rule of thumb from lecture.)
 
-c. Do the two intervals overlap? Explain why "$p_5$ is outside the CI of $p_0$" and "the two CIs do not overlap" are different questions. Which one ignores the sampling error in Year 5?
+c. Now apply the rule of thumb from lecture: do the two intervals overlap? Explain why "$p_5$ is outside the CI of $p_0$" and "the two CIs do not overlap" are different questions. Which one ignores the sampling error in Year 5?
 
 ## Question 4: Was the study big enough?
 
-a. Using the sample-size heuristic from lecture (CI width equal to the change you want to detect), solve
+a. Using the sample-size rule from lecture (sample just enough that the two 95% CIs stop overlapping), the two half-widths stacked end to end must fit inside the change:
 
 $$
-2\gamma\sqrt{\frac{p(1-p)}{n_c}} = \Delta p
+\gamma\sqrt{\frac{p_0 q_0}{2n}} + \gamma\sqrt{\frac{p_5 q_5}{2n}} = \Delta p
 $$
 
-for $n_c$, where:
+Solve for $2n$, where:
 
-- $n_c$ = number of chromosomes needed per sample
-- $p$ = baseline allele frequency ($p_0$)
+- $2n$ = number of chromosomes sampled **each** year (same effort both years)
+- $p_0, q_0$ and $p_5, q_5$ = allele frequencies in Year 0 and Year 5 (use your estimates)
+- $\gamma$ = 1.96 for 95% intervals
 - $\Delta p$ = change you want to detect (use your answer from Question 1c)
 
 How many chromosomes, and how many fish, would you need? Compare this to what was actually sampled in each year.
 
-b. **A formal test.** The heuristic we learned in the lecture is only a quick check. The most formal way to test is is to use a two-sample test of proportions compares the two estimates directly:
+b. **A formal test.** The CI rules are only quick checks. The standard formal test is a two-sample test of proportions, which compares the two estimates directly (a $2 \times 2$ chi-square test gives the same answer, because $\chi^2 = z^2$):
 
 $$
 z = \frac{p_5 - p_0}{\sqrt{\bar p\,\bar q\left(\dfrac{1}{2n_0} + \dfrac{1}{2n_5}\right)}}
@@ -125,7 +126,7 @@ where:
 
 Calculate $\bar p$ and $z$. Is the change significant at $\alpha = 0.05$? Approximately what is the P-value?
 
-c. Compare your conclusions from Question 3b, Question 3c, and Question 4b. Do they agree? Which would you report to the agency, and why?
+c. Compare your conclusions from Question 3b, Question 3c, and Question 4b. Do they agree? Which would you report to the agency, and why? (All three treat the $2n$ chromosomes as independent draws. Question 5f revisits that assumption.)
 
 ---
 
@@ -176,7 +177,7 @@ where:
 >
 >- $F=0$: heterozygotes are at Hardy-Weinberg expectation.
 >- $F>0$: too few heterozygotes.
->- $F<0$: too many heterozygotes, as under heterozygote advantage or with negative assortative mating.
+>- $F<0$: too many heterozygotes, as with negative assortative mating, or among adults after selection that favors heterozygotes (heterozygote advantage acts after zygotes form, so it shows up in adults, not newborns).
 >
 >**Why might $F>0$?** Different processes leave the same signature:
 >
@@ -221,7 +222,7 @@ c. A change in $p$ at a single locus could reflect selection on that locus, or a
 *Write a briefing of about 500 words for the state environmental agency. Address each of the following, citing your numbers from Parts A to D.*
 
 1. **What happened?** Summarize the allele frequency estimates, their uncertainty, and the change between Year 0 and Year 5.
-2. **Could sampling error alone explain the result?** Explain why we model allele sampling as binomial, what your confidence intervals and formal test show, and why the CI heuristic and the formal test can disagree.
+2. **Could sampling error alone explain the result?** Explain why we model allele sampling as binomial, what your confidence intervals and formal test show, and why the CI shortcut, the lecture's overlap rule, and the formal test can disagree.
 3. **Does the evidence support evolution?** Be precise about what "evolution" means here (a change in allele frequency in the population, not in the sample), and state your level of confidence.
 4. **What evolutionary mechanisms could explain the change?** Discuss at least two, and explain why a heterozygote deficit present in *both* years points to population structure or sampling design rather than to the spill.
 5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and say what each would resolve. Examples: genotyping each reach separately; larger samples (use your answer to Question 4a); many neutral loci; water-chemistry measurements per reach; survival or condition data by genotype; additional sampling years.

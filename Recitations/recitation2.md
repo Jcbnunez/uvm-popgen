@@ -152,6 +152,8 @@ c. When $\beta_i$ is rare ($p \approx 0$), almost every $\beta_i$ copy is in a h
 
 d. The lecture uses $O_{t+1} = O_t(1+s)$, with a constant $s$. Based on parts b and c, argue whether the multiplier is truly constant across all frequencies. Under what kind of dominance would it be closest to constant?
 
+>**Hint.** The lecture's constant multiplier comes from a model where each copy of $\beta_i$ multiplies fitness by the same factor, so that $w_{ij}/w_{jj} = w_{ii}/w_{ij}$. Compare this with the additive model ($h = 0.5$), where each copy *adds* the same amount. Are the two the same when selection is weak? Are they the same when $s_{jj} = 0.5$?
+
 ## Question 7: Sweep time from standing variation
 
 The lecture formula for the time between two frequencies is
@@ -173,7 +175,20 @@ $$
 O = \frac{p}{q} = \frac{p}{1-p}
 $$
 
-b. Calculate $t$ for your data. How long will the sweep take?
+b. Your fitnesses are not multiplicative, so the odds multiplier changes during the sweep (Question 6d) and there is no single $s$ for your data. Use the multiplier at the start of the sweep,
+
+$$
+1 + s = \frac{p_0\,w_{ii} + q_0\,w_{ij}}{p_0\,w_{ij} + q_0\,w_{jj}}
+$$
+
+where:
+
+- $p_0 = 0.25$, $q_0 = 0.75$
+- $w_{ii}$, $w_{ij}$, $w_{jj}$ = your relative fitnesses from Question 1
+
+Calculate $t$ in generations and in years. How long will the sweep take?
+
+c. Recalculate $t$ using the multiplier near fixation ($p \approx 1$), where $1 + s = w_{ii}/w_{ij}$. The true sweep time lies between your two answers. Explain why, using your answers to Questions 6b to 6d.
 
 ## Question 8: A brand-new resistance mutation
 

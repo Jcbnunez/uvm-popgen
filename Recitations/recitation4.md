@@ -47,7 +47,7 @@ Archived fin clips from before stocking began show that all three brooks had N<s
 | $\alpha_i\alpha_j$ | 300 | 0.40 | 0.60 | | |
 | $\alpha_j\alpha_j$ | 300 | 0.28 | 0.60 | | |
 
-**Observed frequency of $\alpha_j$ ($q$):** Hatchery 1.00, Ledge 0.00, Birch Hollow 0.19, Sawmill 0.42.
+**Observed frequency of $\alpha_j$ ($q$):** Hatchery 1.00, Ledge 0.00, Birch Hollow 0.09, Sawmill 0.30. Ledge Brook shows that, before stocking, the brooks carried essentially no $\alpha_j$.
 
 ### Haplotypes at $\alpha$ and $\beta$ in Sawmill Brook (1,000 chromosomes)
 
@@ -55,10 +55,10 @@ The two loci are about 1 cM apart ($\rho=0.01$). Every hatchery chromosome carri
 
 | Haplotype | Count |
 |---|---|
-| $\alpha_i\beta_i$ | 500 |
-| $\alpha_i\beta_j$ | 80 |
-| $\alpha_j\beta_i$ | 60 |
-| $\alpha_j\beta_j$ | 360 |
+| $\alpha_i\beta_i$ | 604 |
+| $\alpha_i\beta_j$ | 96 |
+| $\alpha_j\beta_i$ | 10 |
+| $\alpha_j\beta_j$ | 290 |
 
 **Frequency of $\beta_i$:** Ledge 0.88, Sawmill (calculate in Question 7), Hatchery 0.00.
 
@@ -176,11 +176,13 @@ where:
 
 a. Set $\Delta q=0$ and show that the non-trivial equilibrium is $q^*=\sqrt{m/s}$.
 
-b. Calculate $q^*$ for Ledge, Birch Hollow, and Sawmill. Compare to the observed frequencies of $\alpha_j$.
+b. Calculate $q^*$ for Ledge, Birch Hollow, and Sawmill. Compare to the observed frequencies of $\alpha_j$. Are the brooks at equilibrium?
 
-c. Compare locus N and locus $\alpha$ in Sawmill Brook. Where will N<sub>i</sub> end up if stocking continues forever? Where will $\alpha_j$ end up? Explain in words why one locus has a stopping point short of the hatchery frequency and the other does not.
+c. **Has there been enough time?** Before stocking, $q\approx 0$. Even if $\alpha_j$ were neutral, after 10 generations it could only have reached $1-(1-m)^{10}$, the same fraction of the gap that locus N closed (Question 1). Calculate this ceiling for Birch Hollow and Sawmill and compare it to $q^*$. Argue whether each brook could be at equilibrium yet, and whether selection makes the approach faster or slower. (Hint: selection removes $\alpha_j$, so it can only hold $q$ below the neutral curve.)
 
-d. Your selection coefficient is not small ($s=0.30$). Which step in the derivation used the weak-selection approximation? Would you expect the exact answer to be very different? (You do not need to calculate it.)
+d. Compare locus N and locus $\alpha$ in Sawmill Brook. Where will N<sub>i</sub> end up if stocking continues forever? Where will $\alpha_j$ end up? Explain in words why one locus has a stopping point short of the hatchery frequency and the other does not.
+
+e. Your selection coefficient is not small ($s=0.30$). Which step in the derivation used the weak-selection approximation? Would you expect the exact answer to be very different? (You do not need to calculate it.)
 
 ## Question 6: Migration load and gene swamping
 
@@ -189,6 +191,19 @@ a. Mean fitness is $\bar w=1-s\,q^2$ when $h=0$. Substitute $q^*$ and show that 
 b. A proposal would raise stocking in Sawmill to $m=0.15$. Calculate the new $q^*$, the fraction of $jj$ fry, and $\bar w$.
 
 c. For $h=0$, how large must $m$ be before $q^*$ reaches 1 and the acid-tolerant allele is lost (**gene swamping**)?
+
+d. **Does dominance matter?** For any $h$, setting $m(1-q)=s\,p\,q\left[h+(1-2h)q\right]$ (migration in, selection out) gives the equilibrium condition
+
+$$
+m=s\,q^*\left[h+(1-2h)q^*\right]
+$$
+
+where:
+
+- $h$ = dominance coefficient of $\alpha_j$ ($w_{ij}=1-hs$)
+- $q^*$ = equilibrium frequency of $\alpha_j$ in the brook
+
+Show that for an additive allele ($h=1/2$), $q^*=2m/s$. Calculate $q^*$ for Sawmill under $h=1/2$ and compare it to your $h=0$ answer. At what $m$ does swamping occur when $h=1/2$? Explain why a recessive maladaptive allele reaches a **higher** frequency, yet the population can absorb **more** migration before local adaptation is lost. (Hint: for the higher frequency, ask where most $\alpha_j$ copies are hiding when $q$ is small. For the swamping threshold, ask where the last few $\alpha_i$ copies sit when $q$ is close to 1, and what fitness they have under each $h$.)
 
 ---
 
@@ -231,27 +246,29 @@ d. With $\rho=0.01$, what fraction of $D$ does recombination remove each generat
 
 ## Question 9: A genomic island of divergence
 
-The table gives $F_{ST}$ between Ledge and Sawmill Brooks for markers at increasing distance from $\alpha$.
+Sawmill Brook and the hatchery strain are adapted to different environments, yet they exchange genes every generation. The table gives $F_{ST}$ between **Sawmill Brook and the hatchery** for markers at increasing distance from $\alpha$. The neutral SNPs were chosen to be comparable: at each one, the hatchery is fixed for allele $j$, and allele $i$ had a frequency of about 0.88 in the wild brooks before stocking (as at $\beta$, and as in Ledge Brook today).
 
-| Marker | Recombination fraction from $\alpha$ ($\rho$) | $F_{ST}$ (Ledge vs. Sawmill) |
+| Marker | Recombination fraction from $\alpha$ ($\rho$) | $F_{ST}$ (Sawmill vs. hatchery) |
 |---|---|---|
 | $\alpha$ | 0 | (calculate) |
 | $\beta$ | 0.01 | (calculate) |
-| SNP 3 | 0.05 | 0.10 |
-| SNP 4 | 0.20 | 0.07 |
-| Genome-wide average, unlinked SNPs | 0.5 | 0.06 |
+| SNP 3 | 0.05 | 0.43 |
+| SNP 4 | 0.20 | 0.40 |
+| Genome-wide average, unlinked SNPs | 0.5 | 0.38 |
 
-a. Calculate $F_{ST}$ at $\alpha$ and at $\beta$ between Ledge and Sawmill.
+a. Calculate $F_{ST}$ at $\alpha$ and at $\beta$ between Sawmill and the hatchery.
 
 b. Sketch $F_{ST}$ against $\rho$. Describe the shape in one or two sentences.
 
 c. Explain this pattern in terms of Questions 5 and 8: why does selection at $\alpha$ make **nearby** neutral markers resist gene flow, and why does the effect fade with distance?
 
-d. The department wants to estimate how much stocking has homogenized the brooks. Should it use markers near $\alpha$, or unlinked markers? Why?
+d. A colleague computes $F_{ST}$ between **Ledge and Sawmill** instead, at the same neutral markers, and finds it is *lowest* near $\alpha$ and rises with $\rho$. Is this a contradiction? Argue using which allele selection favors in Sawmill Brook. (Hint: which population do the markers near $\alpha$ stay similar to?)
 
-e. A genome scan finds another region with high $F_{ST}$ in a part of the chromosome with very little recombination. Is this proof of a second acid-tolerance gene? Name one other process from the linked selection lecture that could elevate $F_{ST}$ there, and one piece of evidence that would help you decide.
+e. The department wants to estimate how much stocking has homogenized the brooks. Should it use markers near $\alpha$, or unlinked markers? Why?
 
-> **Selection protects its neighbors from gene flow.** At an unlinked neutral SNP, a hatchery allele that enters a brook is judged only by chance; it stays. At a SNP close to $\alpha$, a hatchery allele usually arrives on the same chromosome as $\alpha_j$, and is removed whenever selection removes that chromosome. It escapes only if recombination moves it onto an $\alpha_i$ background first. So the **effective** migration rate is lowest at the selected locus and rises with recombination distance. Scans of $F_{ST}$ along the genome use exactly this signature to find candidate adaptive genes, which is why marine-freshwater stickleback and latitudinal *Drosophila* clines show "islands" of divergence amid a sea of similarity.
+f. A genome scan finds another region with high $F_{ST}$ in a part of the chromosome with very little recombination. Is this proof of a second acid-tolerance gene? Name one other process from the linked selection lecture that could elevate $F_{ST}$ there, and one piece of evidence that would help you decide.
+
+> **Selection protects its neighbors from gene flow.** At an unlinked neutral SNP, a hatchery allele that enters a brook is judged only by chance; it stays. At a SNP close to $\alpha$, a hatchery allele usually arrives on the same chromosome as $\alpha_j$, and is removed whenever selection removes that chromosome. It escapes only if recombination moves it onto an $\alpha_i$ background first. So the **effective** migration rate is lowest at the selected locus and rises with recombination distance. Linkage only *slows* gene flow: in this drift-free model, every neutral marker except $\alpha$ itself eventually reaches the hatchery frequency. In real genomes, genetic drift keeps the island in place (Exam 3). Scans of $F_{ST}$ along the genome use exactly this signature to find candidate adaptive genes, which is why marine-freshwater stickleback and latitudinal *Drosophila* clines show "islands" of divergence amid a sea of similarity.
 
 ---
 
@@ -260,7 +277,7 @@ e. A genome scan finds another region with high $F_{ST}$ in a part of the chromo
 *Write a briefing of about 500 words for the **Vermont Fish & Wildlife Department**. The department is deciding whether to continue, reduce, or increase stocking in acid-affected headwater brooks. Address each of the following, citing your numbers.*
 
 1. **Has stocking changed wild brook trout?** Summarize your neutral-locus predictions, your genetic estimates of $m$, and the $F_{ST}$ results. Explain why the number of fish stocked overstates gene flow, and why low $F_{ST}$ among brooks is not evidence of natural connectivity here.
-2. **Why does acid tolerance persist?** Explain migration-selection balance in plain language, compare $q^*$ to the observed frequencies, and contrast the fate of a neutral locus with the fate of the acid-tolerance locus under continued stocking.
+2. **Why does acid tolerance persist?** Explain migration-selection balance in plain language, compare $q^*$ to the observed frequencies, say whether the brooks have had time to reach it, and contrast the fate of a neutral locus with the fate of the acid-tolerance locus under continued stocking.
 3. **How much stocking is too much?** Report the migration load and what happens under the proposed $m=0.15$. Explain gene swamping, and why the swamping threshold depends on dominance ($h$), using your results from Question 6.
 4. **What does the genome reveal?** Interpret $D$, $r^2$, hitchhiking at $\beta$, and the $F_{ST}$ profile around $\alpha$. Explain why markers near a locally adaptive gene behave differently from the rest of the genome, and which markers should be used to monitor gene flow.
 5. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: parentage analysis to measure how often stocked fish actually breed; common-garden acid-pulse trials with crosses to confirm $s$ and $h$; temporal fin-clip samples to test whether $q$ has reached equilibrium; dense SNP sampling around $\alpha$ to map the island; testing a locally sourced, acid-tolerant broodstock.)

@@ -83,7 +83,7 @@ c. Mutation alone would push the population almost entirely toward the disease a
 
 ## Question 3: The balance point
 
-a. Use the mutation-selection balance equation to calculate the equilibrium frequency $\hat q$ of the disease allele.
+a. Use the mutation-selection balance equation for a **recessive** disease allele ($h=0$), $\hat q\approx\sqrt{\mu/s_{jj}}$, to calculate the equilibrium frequency $\hat q$ of the disease allele. (For a partly dominant allele, $h>0$, the balance is instead $\hat q\approx\mu/(h\,s_{jj})$.)
 
 b. At equilibrium, what is the carrier frequency ($2pq$)? What fraction of births is affected ($q^2$)? In a population of 5,000,000, how many carriers and how many affected births do you expect?
 
@@ -105,7 +105,7 @@ Suppose effective therapy lets affected individuals survive to reproductive age 
 
 a. Calculate the new selection coefficient $s_{jj}$, the new equilibrium $\hat q$, the new carrier frequency, and the new birth incidence. By what factor has incidence changed at the new equilibrium?
 
-b. Now suppose therapy were perfect, so that selection against affected individuals disappears entirely ($s_{jj}=0$). Mutation then adds roughly $\mu$ to $q$ each generation. How many generations would it take for $q$ to rise from 0.001 to 0.002? Convert to years.
+b. Now suppose therapy were perfect, so that selection against affected individuals disappears entirely ($s_{jj}=0$). Mutation then adds $\Delta_\mu q=\mu p-\nu q$ to $q$ each generation, which is roughly $\mu$ here because $p\approx1$ and $\nu q$ is tiny. How many generations would it take for $q$ to rise from 0.001 to 0.002? Convert to years.
 
 c. Compare the timescale in part (b) to a human lifetime and to the timescale of medical progress. What does this say about how quickly relaxed selection changes the population frequency of a disease allele? (Note: this is a statement about evolutionary dynamics, not a policy recommendation.)
 
@@ -138,13 +138,24 @@ e. Calculate
 
 f. $D'$ is high but $r^2$ is tiny. Explain how both can be true here. What does this mean for using the marker to screen the general population?
 
+g. Only 20 of the 20,000 chromosomes carry A<sub>j</sub>. Recalculate $D'$ as if the A<sub>j</sub>B<sub>i</sub> count were 1 or 3 instead of 2 (keep 20 A<sub>j</sub> chromosomes in total). How much does $D'$ move? How confident should we be in the observed value?
+
 ## Question 6: Recombination and the age of the disease allele
 
 a. For each marker (M1, M2, M3), use $t=\ln f/\ln(1-\rho)$ to calculate the half-life of LD ($f=0.5$) and the time for 90% of LD to decay ($f=0.1$), in generations and in years.
 
-b. Suppose the disease allele arose **once**, 40 generations ago (about 1,000 years), on a chromosome carrying marker allele B<sub>j</sub>. Then at the start $D'=1$. Calculate the fraction of LD remaining, $(1-\rho)^{40}$, for each marker.
+   where:
+   - $t$ is the number of generations,
+   - $f=D_t/D_0$ is the fraction of the starting LD that remains (this applies to $D$ and $D'$; $r^2\propto D^2$ decays about twice as fast),
+   - $\rho$ is the recombination fraction between the marker and VED1.
 
-c. The observed $D'$ for the 20 kb marker (M1-like, $\rho=0.0002$) is 0.857. How does this compare to the prediction from part (b)? Recombination alone cannot explain the gap over 40 generations. Using what you learned in Part A about mutation-selection balance, propose a biological explanation.
+b. As a working hypothesis, suppose the disease allele arose **once**, 40 generations ago (about 1,000 years), on a chromosome carrying marker allele B<sub>j</sub>. Then at the start $D'=1$. Calculate the fraction of LD remaining, $(1-\rho)^{40}$, for each marker.
+
+c. The observed $D'$ for the 20 kb marker (M1, $\rho=0.0002$) is 0.857. How does this compare to the prediction from part (b)? Recombination alone cannot explain the gap over 40 generations.
+
+- i. Use $t=\ln f/\ln(1-\rho)$ with $f=0.857$ to find how old a single-origin allele would have to be for recombination alone to explain the observed $D'$. Convert to years.
+- ii. Now use Part A. At mutation-selection balance, mutation raises the frequency of A<sub>j</sub> by about $\mu$ per generation (and selection removes the same amount), so a fraction of about $\mu/q$ of disease copies is brand new each generation. Calculate $\mu/q$ and the average age of a disease copy, about $q/\mu$ generations. Is a single origin 40 generations ago consistent with balance?
+- iii. Propose a biological explanation for the observed $D'$. Which explanation from (i) and (ii) do you find more plausible, and what data would tell them apart?
 
 ## Question 7: A marker that predicts disease for the wrong reason
 
@@ -158,7 +169,9 @@ c. Calculate the PPV in the mixed sample. Compare it to the baseline $p_{A_j}$ i
 
 d. Is the marker causing, or even biologically related to, the disease in this example? Explain why it still looks informative in the mixed sample.
 
-e. How long would this admixture-generated LD last for a marker 200 kb away ($\rho=0.002$) compared to an unlinked marker ($\rho=0.5$)? Why does this matter for a clinic whose patients are descended from mixed ancestry?
+e. So far the two communities are separate, and the LD exists only because the clinic samples both. Will it decay over time if the communities stay separate? Explain.
+
+f. Now suppose the two communities intermarry and then mate at random as one population (admixture). From then on, $D_t=D_0(1-\rho)^t$. How long would this admixture-generated LD last for a marker 200 kb away ($\rho=0.002$) compared to an unlinked marker ($\rho=0.5$)? Why does this matter for a clinic whose patients are descended from mixed ancestry?
 
 ---
 
@@ -169,5 +182,5 @@ e. How long would this admixture-generated LD last for a marker 200 kb away ($\r
 1. **Why does VED persist?** Explain mutation-selection balance in plain language, and compare what the equation predicts to what the registry and carrier survey show. Explain why most disease alleles are hidden in healthy carriers.
 2. **Will therapy change the incidence?** Describe what happens to the equilibrium carrier frequency and birth incidence as selection against affected individuals weakens, and how fast. Be clear about the difference between the long-run equilibrium and what planners will see over the next few decades.
 3. **Can a marker stand in?** Interpret $D'$, $r^2$, sensitivity, and PPV for the marker. Explain how recombination limits how far from the gene a marker can be, using your half-life results.
-4. **When would a marker mislead?** Discuss at least two ways a marker-based test can fail: mixed ancestry (stratification), recurrent mutation creating many independent disease alleles (allelic heterogeneity), and the age of the disease allele.
+4. **When would a marker mislead?** Discuss at least two ways a marker-based test can fail: samples that pool separate communities (stratification) or recently mixed ones (admixture), recurrent mutation creating many independent disease alleles (allelic heterogeneity), and the age of the disease allele.
 5. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: direct sequencing in a validation cohort, family-based phasing to determine which marker allele travels with the disease allele, reference panels from several ancestries, and registry data over time.)
