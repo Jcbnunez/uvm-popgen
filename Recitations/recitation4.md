@@ -246,7 +246,7 @@ d. With $\rho=0.01$, what fraction of $D$ does recombination remove each generat
 
 ## Question 9: A genomic island of divergence
 
-Sawmill Brook and the hatchery strain are adapted to different environments, yet they exchange genes every generation. The table gives $F_{ST}$ between **Sawmill Brook and the hatchery** for markers at increasing distance from $\alpha$. The neutral SNPs were chosen to be comparable: at each one, the hatchery is fixed for allele $j$, and allele $i$ had a frequency of about 0.88 in the wild brooks before stocking (as at $\beta$, and as in Ledge Brook today).
+Sawmill Brook and the hatchery strain are adapted to different environments, yet they exchange genes every generation. The table gives $F_{ST}$  between **Sawmill Brook and the hatchery** for markers at increasing distance from $\alpha$. The neutral SNPs were chosen to be comparable: at each one, the hatchery is fixed for allele $j$, and allele $i$ had a frequency of about 0.88 in the wild brooks before stocking (as at $\beta$, and as in Ledge Brook today).
 
 | Marker | Recombination fraction from $\alpha$ ($\rho$) | $F_{ST}$ (Sawmill vs. hatchery) |
 |---|---|---|
