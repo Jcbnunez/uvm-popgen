@@ -122,7 +122,7 @@ where:
 
 - $\bar p$ = pooled frequency of $\alpha_i$ across both samples (total $\alpha_i$ copies divided by total chromosomes), and $\bar q = 1 - \bar p$
 - $2n_0$, $2n_5$ = chromosomes sampled in Year 0 and Year 5
-- $|z| > 1.96$ means the difference is significant at the 5% level (two-sided)
+- $\vert z \vert > 1.96$ means the difference is significant at the 5% level (two-sided)
 
 Calculate $\bar p$ and $z$. Is the change significant at $\alpha = 0.05$? Approximately what is the P-value?
 
