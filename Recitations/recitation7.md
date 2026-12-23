@@ -4,7 +4,7 @@
 
 Every spring before dawn, male greater prairie chickens (*Tympanuchus cupido*) gather on a patch of short grass called a **lek**, or booming ground. They inflate orange air sacs on their necks, stamp their feet, and make a low "booming" call that carries for kilometers. Hens visit the lek, watch the display, and choose a mate. Most hens choose the same one or two dominant males. Most males on the lek never mate at all.
 
-Prairie chickens once numbered in the millions across the tallgrass prairie. As prairie was plowed for row crops, the birds disappeared from most of their range. In this exercise, a remnant population survives on two small grassland sanctuaries in east-central Illinois, about 100 km from the nearest other prairie chickens. Counts fell from thousands of birds in the 1930s to a few dozen by 1990, even though the sanctuaries were protected and the habitat was managed.
+Prairie chickens once numbered in the millions across the tallgrass prairie. As prairie was plowed for row crops, the birds disappeared from most of their range. In this exercise, a remnant population survives on two small grassland sanctuaries in southeastern Illinois, about 640 km from the nearest large prairie chicken populations. Counts fell from thousands of birds in the 1930s to a few dozen by 1990, even though the sanctuaries were protected and the habitat was managed.
 
 Then something else went wrong. Biologists checking nests noticed that **fewer and fewer eggs were hatching**. The hens were laying normal clutches, but many eggs were never fertilized or the embryos died. Hatching success in the large, healthy populations of Kansas and Minnesota stayed high.
 
@@ -143,7 +143,7 @@ c. Kansas has $H=0.62$ and Illinois started at 0.60 in 1970. What does this sugg
 
 ## Question 4: The scaled selection coefficient
 
-Lecture 19 argued that a new mutation's fate depends on how strong selection is relative to drift, and that the deciding quantity is $N_e$ multiplied by the heterozygote's selection coefficient $hs$. Kimura made this precise. For a new mutation that starts as one copy, its fixation probability **relative to a neutral mutation** is approximately
+Lecture 19 showed that a new mutation's fate depends on how strong selection is relative to drift, and that the deciding quantity is $S=4N_ehs$. From Kimura's result, for a new mutation that starts as one copy, the fixation probability **relative to a neutral mutation** is approximately
 
 $$
 R=\frac{S}{1-e^{-S}}
@@ -158,7 +158,7 @@ where:
 - $hs$ = fitness advantage ($hs>0$) or cost ($hs<0$) of the heterozygote, which is where a new mutation almost always finds itself
 - $N_e$ = effective population size
 
-(Lecture 19's rule of thumb, $2N_e|hs|\approx1$, marks the same boundary to within a factor of 2. For a rough boundary that difference does not matter.)
+(Lecture 19 puts the boundary between drift and selection at $4N_e|hs|\approx1$, which is $|S|\approx1$. Some textbooks use $2N_e|hs|\approx1$. For a rough boundary that factor of 2 does not matter.)
 
 **Caution.** This formula counts only selection on heterozygotes. It is accurate when $h$ is near 0.5 and becomes a rough approximation as $h$ moves away from 0.5. When $h=0$ it gives $S=0$ and $R=1$, but selection still acts on the $ii$ homozygotes once the allele drifts up, so the allele is weakly selected, not neutral (Questions 5d and 6c).
 
@@ -168,7 +168,7 @@ b. Shade the region $-1<S<1$. In this "nearly neutral zone," how different is $R
 
 c. For $S>5$, how does $R$ compare with $S$? For $S<-5$, what is $R$ close to? Describe in words what selection is doing in each region.
 
-d. **Argue it.** $S$ contains $N_e$ but not $hs$ alone. Explain why the **same mutation**, with the same effect on fitness, can be effectively neutral in one population and strongly selected in another.
+d. **Argue it.** $S$ depends on $N_e$ as well as on $hs$. Explain why the **same mutation**, with the same effect on fitness, can be effectively neutral in one population and strongly selected in another.
 
 ## Question 5: Why are eggs failing?
 
@@ -178,11 +178,11 @@ a. Calculate $S$ and $R$ for this allele in Kansas ($N_e=5000$), in Illinois in 
 
 b. **Graph it.** On one graph with $N_e$ on a log-scale x-axis from 1 to 10,000, plot $|S|$ for three alleles: $hs=-0.001$, $-0.01$, and $-0.05$. Draw a horizontal line at $|S|=1$. For each allele, read off the $N_e$ below which it enters the nearly neutral zone. Mark the Kansas and the 1980s Illinois values of $N_e$ on the x-axis.
 
-c. **Argue it.** In Kansas, alleles like this one are kept rare by selection. Illinois started the 1970s carrying many of them at low frequency, at many loci. In the 1980s they drift up or down almost as if they were neutral, and some of them become common. Each one costs only about 1% of hatching in heterozygotes. Explain how this could add up to the drop in hatching success from 91% to 56% in only about 10 generations. Why does this drop come mainly from alleles that were **already present** in 1970, not from new mutations? (Hints: think about many loci at once. A new neutral mutation takes about $4N_e$ generations to fix by drift. How many generations is that for $N_e\approx14$?)
+c. **Argue it.** In Kansas, alleles like this one are kept rare by selection. Illinois started the 1970s carrying many harmful alleles at low frequency, at many loci. In the 1980s the mild ones drift almost as if they were neutral. Drift has no preferred direction, so it barely changes the **average** frequency of harmful alleles. What it does change is how many chicks carry **two copies**: as heterozygosity falls (Question 3), homozygotes become more common across the genome. Explain how this could add up to the drop in hatching success from 91% to 56% in only about 10 generations. Which would contribute more to a drop this fast: mild alleles like this one, or strongly harmful recessive alleles that heterozygotes used to hide? Why does the drop come mainly from alleles that were **already present** in 1970, not from new mutations? (Hints: think about many loci at once. Here an $ii$ embryo is only 4% less likely to hatch. What if it always died? A new neutral mutation takes about $4N_e$ generations to fix by drift. How many generations is that for $N_e\approx14$?)
 
-d. **Argue it.** Now consider a **fully recessive** deleterious allele ($h=0$, $s=-0.5$). When it is rare, it is almost always in heterozygotes. What is $S$? While it is rare, is this allele hidden from selection in Kansas too? Is it still hidden once it becomes common enough to appear in $ii$ homozygotes? In a small population, homozygotes become more common because relatives mate with each other. Explain why this means small populations face two problems: weak selection against mildly harmful alleles (this question) and exposure of hidden recessive ones (inbreeding depression).
+d. **Argue it.** Now consider a **fully recessive** deleterious allele ($h=0$, $s=-0.5$). When it is rare, it is almost always in heterozygotes. What is $S$? While it is rare, is this allele hidden from selection in Kansas too? Is it still hidden once it becomes common enough to appear in $ii$ homozygotes? In a small population, homozygotes become more common because relatives mate with each other. Explain why this means small populations face two problems: weak selection against mildly harmful alleles (parts a and b) and exposure of hidden recessive ones (inbreeding depression).
 
-e. **Argue it.** Hatching success fell, but the population did not go extinct right away. Why does natural selection not simply restore hatching success? (Hint: what is $S$ for each individual allele?)
+e. **Argue it.** Hatching success fell, but the population did not go extinct right away. Why does natural selection not simply restore hatching success? (Hint: what is $S$ for each mild allele? And at a locus where Illinois has already lost $j$, what is left for selection to choose?)
 
 ## Question 6: Can Illinois adapt?
 
@@ -212,7 +212,7 @@ c. **Argue it.** The Kansas birds carry the "good" allele $j$ at many loci where
 
 d. **Argue it.** List one genetic risk of translocation. (Hint: recitation 4. Could Illinois birds have local adaptations that Kansas birds lack?) Explain why the team might still judge the benefit worth the risk.
 
-> **Small populations cannot see small effects.** The spring count of 60 prairie chickens overstated the population's genetic size by roughly fourfold, because only a handful of males fathered the chicks and because the population still carried the memory of its 1980s crash. In a population that small, drift is strong enough to overpower selection on any allele whose effect is below about $1/(4N_e)$. Mildly harmful alleles that a large population would purge drift freely, and some of them fix. Each one does little damage, but together they can cut hatching success nearly in half. The same weakness slows adaptation, because beneficial alleles of small effect behave almost as if they were neutral. This is why conservation genetics focuses on $N_e$ rather than $N$, and why moving a modest number of new birds into a small population, a genetic rescue, can do what decades of habitat protection could not.
+> **Small populations cannot see small effects.** The spring count of 60 prairie chickens overstated the population's genetic size by roughly fourfold, because only a handful of males fathered the chicks. The population also still carried the memory of its 1980s crash. In a population that small, drift is strong enough to overpower selection on any allele whose effect is below about $1/(4N_e)$. Mildly harmful alleles that a large population would purge drift freely, and over many generations some of them fix. Inbreeding adds a second, faster problem: it exposes strongly harmful recessive alleles that heterozygotes used to hide. Together, many such loci can cut hatching success nearly in half. Weak selection also slows adaptation, because beneficial alleles of small effect behave almost as if they were neutral. This is why conservation genetics focuses on $N_e$ rather than $N$, and why moving a modest number of new birds into a small population, a genetic rescue, can do what decades of habitat protection could not.
 
 ---
 
@@ -222,7 +222,7 @@ d. **Argue it.** List one genetic risk of translocation. (Hint: recitation 4. Co
 
 1. **How small is the population?** Report the census size, the effective size from the lek data, and the harmonic-mean effective size from 1970–1989. Explain in plain language why they differ.
 2. **Is the loss of heterozygosity explained by drift?** Compare your predicted 1990 heterozygosity with the observed value, and say which measure of population size gives the best prediction.
-3. **Why are eggs failing?** Use the scaled selection coefficient to explain how a small $N_e$ lets mildly harmful alleles accumulate, and separate this from inbreeding depression caused by recessive alleles.
+3. **Why are eggs failing?** Use the scaled selection coefficient to explain how a small $N_e$ lets mildly harmful alleles accumulate, separate this from inbreeding depression caused by recessive alleles, and say which better explains a drop this fast.
 4. **Can the population adapt on its own?** Use your Question 6 results to explain what a small $N_e$ means for responding to new threats such as parasites.
 5. **What should the team do?** Compare habitat expansion alone with translocation. Which one restores lost alleles, and which one only slows further loss? Note at least one risk of translocation.
 6. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: record which males mate on each lek every year to track $N_e$; genotype chicks to measure each male's paternity directly; track hatching success and $H$ in the years after translocation to test the rescue; compare Illinois, Kansas, and Minnesota birds at many loci to look for local adaptation; screen translocated birds for disease.)

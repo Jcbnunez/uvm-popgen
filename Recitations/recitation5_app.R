@@ -86,7 +86,7 @@ t_exact <- function(q0, d, sii, sjj, max_gen = 5000) {
 # colleague's simulation table from the recitation handout
 sim_table <- data.frame(
   gen = c(0, 2, 4, 6, 8, 10, 12, 15, 20, 25, 30),
-  q   = c(0.010, 0.020, 0.038, 0.068, 0.112, 0.166, 0.218, 0.276, 0.318, 0.330, 0.333))
+  q   = c(0.010, 0.020, 0.038, 0.068, 0.112, 0.166, 0.218, 0.276, 0.318, 0.330, 0.332))
 
 # colour-blind-safe palette (Okabe-Ito)
 col_main <- "#0072B2"; col_alt <- "#D55E00"; col_ok <- "#009E73"

@@ -62,7 +62,7 @@ c. Calculate the observed change, $\Delta p = p_5 - p_0$, and the average change
 
 a. Each chromosome you sample either carries $\alpha_i$ (with probability $p$) or does not (with probability $q$). Explain why the number of $\alpha_i$ copies in a sample of $2n$ chromosomes follows a binomial distribution. Which assumption about how chromosomes are sampled does this require?
 
-b.  The uncertainty in an allele frequency estimate is measured by its standard error:
+b. The uncertainty in an allele frequency estimate is measured by its standard error:
 
 $$SE(\hat p)=\sqrt{\frac{pq}{2n}}$$
 
@@ -97,7 +97,7 @@ c. Now apply the rule of thumb from lecture: do the two intervals overlap? Expla
 
 ## Question 4: Was the study big enough?
 
-a. Using the sample-size rule from lecture (sample just enough that the two 95% CIs stop overlapping), the two half-widths stacked end to end must fit inside the change:
+a. Under the sample-size rule from lecture (sample just enough that the two 95% CIs stop overlapping), the two half-widths stacked end to end must fit inside the change:
 
 $$
 \gamma\sqrt{\frac{p_0 q_0}{2n}} + \gamma\sqrt{\frac{p_5 q_5}{2n}} = \Delta p
@@ -124,7 +124,7 @@ where:
 - $2n_0$, $2n_5$ = chromosomes sampled in Year 0 and Year 5
 - $\vert z \vert > 1.96$ means the difference is significant at the 5% level (two-sided)
 
-Calculate $\bar p$ and $z$. Is the change significant at $\alpha = 0.05$? Approximately what is the P-value?
+Calculate $\bar p$ and $z$. Is the change significant at the 5% level? Approximately what is the P-value?
 
 c. Compare your conclusions from Question 3b, Question 3c, and Question 4b. Do they agree? Which would you report to the agency, and why? (All three treat the $2n$ chromosomes as independent draws. Question 5f revisits that assumption.)
 
@@ -147,7 +147,7 @@ where:
 - $O$ = observed genotype count
 - $E$ = expected genotype count under Hardy-Weinberg
 - degrees of freedom = 3 genotypes $-$ 1 (counts sum to $n$) $-$ 1 (allele frequency estimated from the data) $= 1$
-- the critical value at $\alpha = 0.05$ with 1 df is 3.84
+- the critical value at the 5% level with 1 df is 3.84
 
 Is either year out of Hardy-Weinberg equilibrium? (Note: one expected count in Year 0 is below 5. What does that imply about trusting the chi-square approximation?)
 
@@ -163,15 +163,13 @@ where:
 - $H_{obs}$ = observed fraction of heterozygotes
 - $H_{exp}$ = fraction expected under Hardy-Weinberg
 
+d. The heterozygote deficit is present **before** the spill as well as after. What does that tell you about whether the deficit was caused by the spill?
 
->**The heterozygote deficit, $F$.** Hardy-Weinberg predicts how many heterozygotes a randomly mating population should have. $F$ measures how far the observed count falls short of that prediction:
->
->$$F = 1-\frac{H_{obs}}{H_{exp}}$$
->
->where:
->
->- $H_{obs} = N_{ij}/n$ = observed proportion of heterozygotes
->- $H_{exp} = 2pq$ = proportion expected under Hardy-Weinberg
+e. Recall that fish from three reaches were pooled. Suppose the reaches differ in allele frequency. Explain why pooling them produces fewer heterozygotes than $2pq$ predicts, even if every reach is in Hardy-Weinberg on its own. (This is called the **Wahlund effect**.) Name two other explanations for a heterozygote deficit.
+
+f. Question 2a assumed that the two chromosomes inside one fish are independent draws. When $F > 0$ they are not. Suppose the deficit comes from inbreeding. The variance of $\hat p$ then becomes $\text{Var}(\hat p) = pq(1+F)/2n$. Without recalculating, does this make the change in Question 4b *more* or *less* convincing?
+
+>**The heterozygote deficit, $F$.** Hardy-Weinberg predicts how many heterozygotes a randomly mating population should have. $F$ (Question 5c) measures how far the observed count falls short of that prediction.
 >
 >**Reading $F$:**
 >
@@ -183,7 +181,7 @@ where:
 >
 >- *Inbreeding:* relatives mate, so offspring often inherit two copies of the same allele.
 >- *Population structure (Wahlund effect):* pooling subpopulations that differ in $p$ creates an apparent deficit, even if each one is in Hardy-Weinberg equilibrium.
->- *Assortative mating:* like genotypes mate with like.
+>- *Positive assortative mating:* like genotypes mate with like.
 >- *Technical artifacts:* null alleles or allele dropout make heterozygotes look like homozygotes.
 >
 >**Key point.** $F$ tells you *that* genotypes are out of Hardy-Weinberg proportions, not *why*. The study design has to rule out explanations. Before blaming selection or inbreeding, ask how the sample was collected.
@@ -194,14 +192,6 @@ where:
 >- *Detecting hidden structure:* a deficit in a pooled sample is often the first hint that "one population" is really several. This is the bridge to $F_{ST}$ later in the course.
 >- *Mating systems:* plant biologists use $F$ to estimate selfing rates. At equilibrium, $F = \frac{S}{2-S}$, where $S$ = selfing rate.
 >- *Data quality:* labs check $F$ locus by locus. A single locus with a large deficit while others look normal usually points to a genotyping problem, not biology.
-
-
-
-d. The heterozygote deficit is present **before** the spill as well as after. What does that tell you about whether the deficit was caused by the spill?
-
-e. Recall that fish from three reaches were pooled. Suppose the reaches differ in allele frequency. Explain why pooling them produces fewer heterozygotes than $2pq$ predicts, even if every reach is in Hardy-Weinberg on its own. (This is called the **Wahlund effect**.) Name two other explanations for a heterozygote deficit.
-
-f. Question 2a assumed that the two chromosomes inside one fish are independent draws. When $F > 0$ they are not. The variance of $\hat p$ then becomes $\text{Var}(\hat p) = pq(1+F)/2n$. Without recalculating, does this make the change in Question 4b *more* or *less* convincing?
 
 ---
 

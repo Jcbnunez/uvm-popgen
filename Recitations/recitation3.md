@@ -7,8 +7,8 @@ The State Department of Health has asked its genetics advisory committee to look
 
 The committee has two questions.
 
-1. **Why does VED persist at all?** If mortality removes affected children every generation, shouldn't the disease allele have disappeared long ago? Likewise, if new therapies allow affected children to survive and reproduce: should we expect the frequency of this allele to increase over time? And would the allele itself become any less harmful?
-2. **Can a cheap test stand in for the expensive one?** When it comes to rare diseases, identifying and monitoring these variants is key. Yet, sequencing the full VED1 gene for every person is costly, since the gene sits in a region of genome with complex transposable elements (this makes sequencing difficult). However, the team of doctors you lead has recently found that nearby SNPs can be read cheaply on a standard genotyping array. Three candidate markers (M1, M2, M3) lie at different distances from VED1. You have phased haplotype data for M1 only. Would these markers work as a stand-in for carrier screening?
+1. **Why does VED persist at all?** If mortality removes affected children every generation, shouldn't the disease allele have disappeared long ago? Likewise, if new therapies allow affected children to survive and reproduce, should we expect the frequency of this allele to increase over time? And would the allele itself become any less harmful?
+2. **Can a cheap test stand in for the expensive one?** When it comes to rare diseases, identifying and monitoring these variants is key. Yet sequencing the full VED1 gene for every person is costly, since the gene sits in a region of the genome with complex transposable elements (this makes sequencing difficult). However, the team of doctors you lead has recently found that nearby SNPs can be read cheaply on a standard genotyping array. Three candidate markers (M1, M2, M3) lie at different distances from VED1. You have phased haplotype data for M1 only. Would these markers work as a stand-in for carrier screening?
 
 
 **Notation.** At the disease locus, allele A<sub>i</sub> is functional (frequency $p$) and allele A<sub>j</sub> is the loss-of-function allele (frequency $q=1-p$). At the marker locus, the alleles are B<sub>i</sub> and B<sub>j</sub>. The four haplotype frequencies are $x_1=$ A<sub>i</sub>B<sub>i</sub>, $x_2=$ A<sub>i</sub>B<sub>j</sub>, $x_3=$ A<sub>j</sub>B<sub>i</sub>, and $x_4=$ A<sub>j</sub>B<sub>j</sub>.
@@ -41,7 +41,7 @@ The committee has two questions.
 
 ### **Marker data for nearby mutations:** Used as a potential bellwether for the disease allele.
 
-**Candidate markers and recombination fractions.** Assume about 1 cM (read as "centi Morgan"; a unit of genetic distance) per megabase, so that $\rho\approx$ (cM)/100. These values are illustrative.
+**Candidate markers and recombination fractions.** Assume about 1 cM (read as "centimorgan"; a unit of genetic distance) per megabase, so that $\rho\approx$ (cM)/100. These values are illustrative.
 
 | Marker | Distance from VED1 | Recombination fraction ($\rho$) |
 |---|---|---|
@@ -91,17 +91,17 @@ c. Compare your predictions to the **birth registry** and the **carrier survey**
 
 d. For $s_{jj}=1$, show that the incidence at equilibrium is $q^2=\mu$. In words, the birth incidence of a fully lethal recessive condition equals the mutation rate per generation. What does this imply about estimating $\mu$ from registry data?
 
-e. Imagine a disease allele (A<sub>j</sub>) at random from the population. It sits in an affected individual only if its partner allele at that locus is also A<sub>j</sub>.  Answer:
+e. Imagine a disease allele (A<sub>j</sub>) at random from the population. It sits in an affected individual only if its partner allele at that locus is also A<sub>j</sub>. Answer:
 
 - i. Under random mating, what is the probability that the partner allele is A<sub>j</sub>? This is the fraction of disease alleles carried by affected individuals, where selection can act.
-- ii. At q = 0.001, how many disease alleles are in a population of 5,000,000? How many are in affected people?.
- - iii. Where are the remaining copies, and why does this make the disease hard to eliminate?
+- ii. At $q=0.001$, how many disease alleles are in a population of 5,000,000? How many are in affected people?
+- iii. Where are the remaining copies, and why does this make the disease hard to eliminate?
 
 f. Show that selection and mutation cancel at $\hat q$: calculate $\Delta_s p$ (exact, $h=0$) and $\Delta_\mu p$ at $q=0.001$.
 
 ## Question 4: What if treatment improves?
 
-Suppose effective therapy lets affected individuals survive to reproductive age 80% of times (i.e., survival increases from 0.0 to 0.8).
+Suppose effective therapy lets affected individuals survive to reproductive age 80% of the time (i.e., survival increases from 0.0 to 0.8).
 
 a. Calculate the new selection coefficient $s_{jj}$, the new equilibrium $\hat q$, the new carrier frequency, and the new birth incidence. By what factor has incidence changed at the new equilibrium?
 
@@ -128,10 +128,10 @@ d. Calculate $r^2$.
 e. Calculate 
 (i) the **sensitivity** (see below) of the marker, $P(\text{B}_j\mid\text{A}_j)$, the fraction of disease alleles that carry marker allele B<sub>j</sub>; 
 (ii) the **fraction of all chromosomes** that carry B<sub>j</sub>; and 
-(iii) the **positive predictive value (PPV)** (see below) , $P(\text{A}_j\mid\text{B}_j)$, the chance that a chromosome carrying B<sub>j</sub> also carries the disease allele. Compare the PPV to the baseline $p_{A_j}$.
+(iii) the **positive predictive value (PPV)** (see below), $P(\text{A}_j\mid\text{B}_j)$, the chance that a chromosome carrying B<sub>j</sub> also carries the disease allele. Compare the PPV to the baseline $p_{A_j}$.
 
->**Two ways to judge a screening marker.** Think of reading marker allele Bj as a "positive" test result for the disease allele Aj. Two questions matter, and they are not the same:
->-   **Sensitivity** asks: _of all the chromosomes that carry the disease allele, what fraction does the marker flag?_ It measures how many disease alleles the test catches. It is written $P(\text{B}_j \mid \text{A}_j)$, read as "the probability of Bj given Aj".
+>**Two ways to judge a screening marker.** Think of reading marker allele B<sub>j</sub> as a "positive" test result for the disease allele A<sub>j</sub>. Two questions matter, and they are not the same:
+>-   **Sensitivity** asks: _of all the chromosomes that carry the disease allele, what fraction does the marker flag?_ It measures how many disease alleles the test catches. It is written $P(\text{B}_j \mid \text{A}_j)$, read as "the probability of B<sub>j</sub> given A<sub>j</sub>".
 >-   **Positive predictive value (PPV)** asks: _of all the chromosomes the marker flags, what fraction really carry the disease allele?_ It measures how often a positive result is right. It is written $P(\text{A}_j \mid \text{B}_j)$.
 >
 >A marker can have high sensitivity and a poor PPV. This happens when the marker allele is common and the disease allele is rare, since most positives will then be false alarms. PPV depends on how common the disease allele is in the population, so you should always compare it to the baseline frequency $p_{A_j}$, which is what you would get from guessing with no marker at all.

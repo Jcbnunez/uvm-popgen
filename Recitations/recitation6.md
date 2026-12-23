@@ -2,7 +2,7 @@
 
 ## Background
 
-The timber rattlesnake (*Crotalus horridus*) once denned on rocky, south-facing ledges throughout the Champlain Valley. For more than a century people killed them on sight, and towns paid bounties for them, so dens were raided every spring as the snakes emerged. Today only a handful of dens survive in the region, and the species is listed as endangered.
+The timber rattlesnake (*Crotalus horridus*) once denned on rocky, south-facing ledges throughout the Champlain Valley. For more than a century people killed them on sight, and towns paid bounties for them, so dens were raided every spring as the snakes emerged. Today only a handful of dens survive in the region, and the species is listed as endangered in Vermont.
 
 Timber rattlesnakes are slow to do anything. Females first breed at roughly 7 to 10 years old and then give birth only every 3 to 4 years. Snakes return to the same den every winter, and a few large males father most of the litters. Two surviving den complexes in this exercise are separated by a highway built in **1962**, and no snake has been recorded crossing it.
 
@@ -223,13 +223,13 @@ where:
 
 c. Assume the reference population is at equilibrium with $H=0.80$. Rearrange to find $4N\mu$, then estimate its $N$.
 
-d. Calculate $\hat H$ for Slate Hollow ($N\approx8$). Is mutation going to rescue this den?
+d. Calculate $\hat H$ for Slate Hollow ($N\approx8$) and Bald Ledge ($N\approx40$). Is mutation going to rescue either den?
 
 e. **Argue it.** Even with **no** drift at all, mutation adds $2\mu(1-H)$ to $H$ per generation, which is **at most** $2\mu\approx0.001$ (and only about half that at $H=0.51$). Using the upper bound of 0.001, roughly how many generations, and years, would it take mutation alone to raise Slate Hollow from 0.51 back to 0.70? Is your answer an overestimate or an underestimate of the true time? What does this imply about how lost variation is regained in practice?
 
 f. **Argue it.** This model (the infinite-alleles model) assumes every mutation creates a brand-new allele. For microsatellites it is only an approximation: they mutate by gaining or losing one repeat, so a new mutation often recreates a length that already exists, and the true $\hat H$ for a given $N$ is somewhat lower. A SNP usually has only two alleles. What is the largest $H=2pq$ a two-allele locus can reach? Why can't the equation above be used unchanged for a single two-allele SNP?
 
-> **Drift never stops, even when the killing does.** The bounties ended decades ago, yet Slate Hollow keeps losing heterozygosity. Every generation, the next generation's genes are a small sample of the current one, and a small sample loses alleles by chance. Drift has no preferred direction, but it is relentless: each generation it removes the fraction $1/2N$ of the heterozygosity that remains, and every neutral allele is eventually fixed or lost. Mutation pushes back, but at microsatellite rates it would take thousands of years to rebuild what a small den loses in a few generations, and in a den of 8 breeders the balance point is almost no variation at all. Once a den is small and isolated, the only fast way to restore variation is to bring new gene copies in. That is the logic behind genetic rescue, the approach that restored heterozygosity in Florida panthers and Isle Royale wolves.
+> **Drift never stops, even when the killing does.** The bounties ended decades ago, yet Slate Hollow keeps losing heterozygosity. Every generation, the next generation's genes are a small sample of the current one, and a small sample loses alleles by chance. Drift has no preferred direction, but it is relentless: each generation it removes the fraction $1/2N$ of the heterozygosity that remains, and every neutral allele is eventually fixed or lost. Mutation pushes back, but at microsatellite rates it would take thousands of years to rebuild what a small den loses in a few generations, and in a den of 8 breeders the balance point is almost no variation at all. Once a den is small and isolated, the only fast way to restore variation is to bring new gene copies in. That is the logic behind genetic rescue, the approach that restored heterozygosity in Florida panthers. It can need repeating: on Isle Royale, the benefit of a single immigrant wolf in 1997 faded within a few generations.
 
 ---
 

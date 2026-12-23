@@ -2,7 +2,7 @@
 
 ## Background
 
-High in the southern Green Mountains, small headwater brooks drain thin soils over granite and schist. These soils buffer acid poorly, and for decades acid deposition has pushed stream pH down, most sharply during spring snowmelt, when an "acid pulse" washes through the gravel where **brook trout** eggs and fry develop. Wild brook trout persist in many of these brooks, and earlier studies suggest that some populations tolerate acid pulses better than others.
+High in the southern Green Mountains, small headwater brooks drain thin soils over gneiss and schist. These soils buffer acid poorly, and for decades acid deposition has pushed stream pH down, most sharply during spring snowmelt, when an "acid pulse" washes through the gravel where **brook trout** eggs and fry develop. Wild brook trout persist in many of these brooks, and earlier studies suggest that some populations tolerate acid pulses better than others.
 
 For about **30 years**, the state has stocked some of these brooks with brook trout from a single **hatchery strain**. The hatchery strain was founded from a well-buffered lowland source and has been raised for generations in neutral-pH water. Stocked fish survive in the wild, and some of them breed with wild fish. Your team studies three brooks:
 
@@ -246,7 +246,7 @@ d. With $\rho=0.01$, what fraction of $D$ does recombination remove each generat
 
 ## Question 9: A genomic island of divergence
 
-Sawmill Brook and the hatchery strain are adapted to different environments, yet they exchange genes every generation. The table gives $F_{ST}$  between **Sawmill Brook and the hatchery** for markers at increasing distance from $\alpha$. The neutral SNPs were chosen to be comparable: at each one, the hatchery is fixed for allele $j$, and allele $i$ had a frequency of about 0.88 in the wild brooks before stocking (as at $\beta$, and as in Ledge Brook today).
+Sawmill Brook and the hatchery strain are adapted to different environments, yet they exchange genes every generation. The table gives $F_{ST}$ between **Sawmill Brook and the hatchery** for markers at increasing distance from $\alpha$. The neutral SNPs were chosen to be comparable: at each one, the hatchery is fixed for allele $j$, and allele $i$ had a frequency of about 0.88 in the wild brooks before stocking (as at $\beta$, and as in Ledge Brook today).
 
 | Marker | Recombination fraction from $\alpha$ ($\rho$) | $F_{ST}$ (Sawmill vs. hatchery) |
 |---|---|---|
@@ -268,7 +268,7 @@ e. The department wants to estimate how much stocking has homogenized the brooks
 
 f. A genome scan finds another region with high $F_{ST}$ in a part of the chromosome with very little recombination. Is this proof of a second acid-tolerance gene? Name one other process from the linked selection lecture that could elevate $F_{ST}$ there, and one piece of evidence that would help you decide.
 
-> **Selection protects its neighbors from gene flow.** At an unlinked neutral SNP, a hatchery allele that enters a brook is judged only by chance; it stays. At a SNP close to $\alpha$, a hatchery allele usually arrives on the same chromosome as $\alpha_j$, and is removed whenever selection removes that chromosome. It escapes only if recombination moves it onto an $\alpha_i$ background first. So the **effective** migration rate is lowest at the selected locus and rises with recombination distance. Linkage only *slows* gene flow: in this drift-free model, every neutral marker except $\alpha$ itself eventually reaches the hatchery frequency. In real genomes, genetic drift keeps the island in place (Exam 3). Scans of $F_{ST}$ along the genome use exactly this signature to find candidate adaptive genes, which is why marine-freshwater stickleback and latitudinal *Drosophila* clines show "islands" of divergence amid a sea of similarity.
+> **Selection protects its neighbors from gene flow.** At an unlinked neutral SNP, a hatchery allele that enters a brook is invisible to selection, so it stays. At a SNP close to $\alpha$, a hatchery allele usually arrives on the same chromosome as $\alpha_j$, and is removed whenever selection removes that chromosome. It escapes only if recombination moves it onto an $\alpha_i$ background first. So the **effective** migration rate is lowest at the selected locus and rises with recombination distance. Linkage only *slows* gene flow: in this drift-free model, every neutral marker with $\rho>0$ eventually reaches the hatchery frequency, and only $\alpha$ itself stops short of it. In real populations, genetic drift works against gene flow, and that lets islands persist (Exam 3). Scans of $F_{ST}$ along the genome use exactly this signature to find candidate adaptive genes, which is why marine-freshwater stickleback and latitudinal *Drosophila* clines show "islands" of divergence amid a sea of similarity.
 
 ---
 

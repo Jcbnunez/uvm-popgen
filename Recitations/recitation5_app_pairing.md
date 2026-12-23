@@ -32,9 +32,9 @@ Pen and paper first for Question 1 (fitness table) and the algebra in 2a, 4e and
 5. **Stopping the bait.** With s_ii = 0, why does the λ formula predict nothing at all, while the exact curve still declines? Compare to the recessive sweep in recitation 2.
 6. **Alternating programs.** Resistance is maintained even though half the years favor $i$. Which genotype has the highest fitness averaged over a bait year and a no-bait year? (Preview of lecture 15.)
 
-## Fact-check notes on recitation5.md (for the instructor)
+## Fact-check notes on recitation5.md (for the TA)
 
-Numbers check: $W$ = 5.6 / 8 / 3.2, $w$ = 0.7 / 1 / 0.4, $s_{ii} = 0.3$, $s_{jj} = 0.6$, $q_{eq} = 1/3$, $L = 0.2$, $\lambda = 0.75$, approximate $t = 12.1$ generations, exact iteration 22 generations, and the simulation table matches the exact recursion to 3 decimals. Unbaited: $w$ = 1 / 1 / 0.4, a recessive cost.
+Numbers check: $W$ = 5.6 / 8 / 3.2, $w$ = 0.7 / 1 / 0.4, $s_{ii} = 0.3$, $s_{jj} = 0.6$, $q_{eq} = 1/3$, $L = 0.2$, $\lambda = 0.75$, approximate $t = 12.1$ generations, exact iteration 22 generations, and the simulation table matches the exact recursion to 3 decimals (generation 30 is 0.332; it was misprinted as 0.333 until 2026-12-23, in both the handout and the app). Unbaited: $w$ = 1 / 1 / 0.4, a recessive cost.
 
 Fixed in recitation5.md on 2026-12-19:
 
@@ -43,3 +43,9 @@ Fixed in recitation5.md on 2026-12-19:
 - **Q6e.** Added a note that lecture 13's sickle-cell example erred the other way (an overestimate), so the direction depends on the starting point.
 - **Background.** It said $ij$ rats get "most of the protection." It now says they are protected and pay little or none of the vitamin K cost, which matches the tables.
 - **Wording.** "Segregational load" is now "segregation load", as in lecture 12.
+
+Fixed in recitation5.md on 2026-12-23:
+
+- **Background.** Warfarin is now "the first anticoagulant rat poison", with resistance first reported in Scotland in 1958. The vitamin K cost is described as belonging to "the strain modeled here", because not every resistant strain pays it. In the app, $s_{jj}$ is that cost, and setting $s_{jj}$ low shows a strain with a small one.
+- **Closing box.** At equilibrium the average cost per **allele copy** is equal ($p\,s_{ii} = q\,s_{jj}$), not the number of rats lost. Tab 1 shows this as the point where the two lines cross.
+- **Briefing 6.** The example now asks whether bait itself harms $ij$ or $jj$ rats.

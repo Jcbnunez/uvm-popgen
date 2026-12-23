@@ -16,7 +16,7 @@ The Vermont Agency of Agriculture has three questions.
 
 **Notation.** At locus $\beta$, allele $\beta_i$ (resistant) has frequency $p$ and allele $\beta_j$ (susceptible) has frequency $q = 1-p$. Genotypes are $ii$, $ij$, and $jj$. $W$ is absolute fitness and $w$ is relative fitness. Following lecture, selection coefficients are measured against the favored homozygote, $s_{jj} = 1 - w_{jj}$, and heterozygote fitness is $w_{ij} = 1 - h\,s_{jj}$. $N$ is the census number of diploid individuals.
 
-**Assumptions.** Random mating, Hardy-Weinberg genotype proportions at birth, selection acting through survival and fecundity within each generation, no mutation or migration (except where stated), and non-overlapping generations. Assume about **14 fly generations per year** in the Champlain Valley.
+**Assumptions.** Random mating, Hardy-Weinberg genotype proportions at birth, selection acting through survival and fecundity within each generation, no mutation or migration (except where stated), and non-overlapping generations. Assume about **14 fly generations per year** in the Champlain Valley. All numbers are illustrative.
 
 ---
 
@@ -106,7 +106,7 @@ where:
 
 a. Using $s_{jj}$ and $h$ from Question 1, calculate $\Delta p$ at $p = 0.02$, $p = 0.50$, and $p = 0.98$. For each, report $pq$, the bracket $[ph + q(1-h)]$, and $\bar w$ separately.
 
-b. Lecture states that selection is fastest when $p = q = 0.5$, because $pq$ is largest there. Compare your $\Delta p$ at $p = 0.50$ to your $\Delta p$ at $p = 0.25$ from Question 3. Which is larger? Use the three pieces in part (a) to explain why the maximum of $\Delta p$ need not fall at $p = 0.5$ when $h \neq 0.5$ or when selection is strong.
+b. It is tempting to say that selection is fastest when $p = q = 0.5$, because $pq$ is largest there. Compare your $\Delta p$ at $p = 0.50$ to your $\Delta p$ at $p = 0.25$ from Question 3. Which is larger? Use the three pieces in part (a) to explain why the maximum of $\Delta p$ need not fall at $p = 0.5$ when $h \neq 0.5$ or when selection is strong.
 
 c. Explain, using $pq$, why the trajectory of a sweep is slow, then fast, then slow.
 
@@ -219,7 +219,7 @@ where:
 - $s$ = per-allele selective advantage
 - the approximation uses $\ln(1+s) \approx s$ when $s \ll 1$
 
-d. Compare your answer to Question 7. The two sweeps have the same $s$, so why does the new mutation take so much longer? What does this say about adaptation from **standing variation** versus **new mutation**?
+d. Compare your answer to Question 7. The new mutation starts from a single copy, and its $s$ is also much smaller. To separate the two effects, recalculate the Question 7 sweep ($p_0 = 0.25$ to $p_1 = 0.99$) with $s = 0.02$. With the same $s$, why does the new mutation still take so much longer? What does this say about adaptation from **standing variation** versus **new mutation**?
 
 e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ increased tenfold to 0.20. Express each as a percent change from part c. Looking at the formula, explain why $s$ matters far more than $N$.
 
@@ -230,7 +230,7 @@ e. Recalculate $t$ (i) with $N$ increased tenfold to 500,000, and (ii) with $s$ 
 *Write a briefing of about 500 words for the **Vermont Agency of Agriculture** and regional orchard growers. Address each of the following, citing your numbers.*
 
 1. **What happened?** Summarize the genotype fitness differences, $s_{jj}$ and $h$, and the predicted allele frequency shift at locus $\beta$ over the next generation and the next few years.
-2. **How does selection act on sweep speed?** Explain the "compound interest" interpretation of allele odds, why the multiplier changes during a sweep when $h \neq 0.5$, and why adaptation from a rare allele follows a slow–fast–slow trajectory.
+2. **How does selection act on sweep speed?** Explain the "compound interest" interpretation of allele odds, why the multiplier changes during a sweep unless fitness is multiplicative (Question 6d), and why adaptation from a rare allele follows a slow–fast–slow trajectory.
 3. **Why does dominance matter here?** Explain how $h$ shapes both the early pace of resistance evolution and the persistence of susceptible alleles hidden in heterozygotes. Use your results from Question 5.
 4. **How do selection strength ($s$) and population size ($N$) shape sweep duration?** Contrast the roles of $1/s$ and $\ln(N)$ for small isolated orchards versus large connected valley populations, and explain why standing variation ($p_0 = 0.25$) produces resistance far faster than a new mutation.
 5. **What additional data would strengthen your conclusion?** Give at least three specific recommendations and explain what each resolves. Examples: unlinked loci to separate selection at $\beta$ from drift and demography; sampling sprayed versus unsprayed (organic or refuge) orchards; dose-response fitness assays across spray concentrations; development-time data to test the $W = \mathcal{M} \times \mathcal{L}$ approximation; multi-season temporal samples.

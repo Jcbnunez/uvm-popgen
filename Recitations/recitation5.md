@@ -2,9 +2,9 @@
 
 ## Background
 
-Warfarin was the first modern rat poison. It blocks the enzyme encoded by the gene **VKORC1**, which recycles vitamin K. Without recycled vitamin K, blood cannot clot, and a rat that eats warfarin bait dies of internal bleeding a few days later. Within a decade of its introduction, Norway rats (*Rattus norvegicus*) in several farming regions had evolved resistance, and resistance alleles at VKORC1 are now known from rat populations around the world.
+Warfarin was the first anticoagulant rat poison, introduced around 1950. It blocks the enzyme encoded by the gene **VKORC1**, which recycles vitamin K. Without recycled vitamin K, blood cannot clot, and a rat that feeds on warfarin bait for several days dies of internal bleeding. Resistant Norway rats (*Rattus norvegicus*) were first reported in Scotland in 1958, and resistance alleles at VKORC1 are now known from rat populations around the world.
 
-Resistance has a price. The resistance allele changes the enzyme so that warfarin binds it poorly, but the altered enzyme also recycles vitamin K poorly. Rats with **two** resistance alleles are protected from the poison but need far more vitamin K than a normal diet provides, so many of them suffer bleeding problems even without poison. Rats with **one** resistance allele are protected from the poison and pay little or none of the vitamin K cost.
+Resistance can have a price. In the strain modeled here, the resistance allele changes the enzyme so that warfarin binds it poorly, but the altered enzyme also recycles vitamin K poorly. Rats with **two** resistance alleles are protected from the poison but need far more vitamin K than a normal diet provides, so many of them suffer bleeding problems even without poison. Rats with **one** resistance allele are protected from the poison and pay little or none of the vitamin K cost.
 
 The **Three Rivers Grain Cooperative** runs a cluster of grain elevators and feed barns that have been baited continuously with warfarin. Barn managers report that baiting "worked great for a few years, then stopped working, but it never stopped working completely." The cooperative's pest-management team has three questions.
 
@@ -48,7 +48,7 @@ A colleague iterated the exact recursion from lecture, one generation at a time.
 
 | Generation $t$ | 0 | 2 | 4 | 6 | 8 | 10 | 12 | 15 | 20 | 25 | 30 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Frequency of $j$ ($q_t$) | 0.010 | 0.020 | 0.038 | 0.068 | 0.112 | 0.166 | 0.218 | 0.276 | 0.318 | 0.330 | 0.333 |
+| Frequency of $j$ ($q_t$) | 0.010 | 0.020 | 0.038 | 0.068 | 0.112 | 0.166 | 0.218 | 0.276 | 0.318 | 0.330 | 0.332 |
 
 ---
 
@@ -231,7 +231,7 @@ d. **Stop baiting.** Use your unbaited fitnesses from Question 1c. Is there stil
 
 e. **Argue it.** A manager proposes alternating years of baiting and no baiting. Without calculating, predict whether resistance would be lost, fixed, or maintained. What would you need to know to decide? (Note: selection that changes direction through time is the topic of lecture 15.)
 
-> **The heterozygote is the best, but the population can't be made only of heterozygotes.** Overdominance is often described as selection "favoring variation," but selection here acts on individuals, not on the population's variation. Each generation, selection favors $ij$ rats. Mendelian segregation then turns a quarter of the offspring of $ij \times ij$ matings back into $ii$ and another quarter into $jj$, and those homozygotes pay their costs again. The equilibrium is the frequency where the two kinds of losses, susceptible rats killed by bait and resistant rats bleeding from vitamin K deficiency, cancel each other. Change either cost and the balance point moves. That is why warfarin-resistant rat populations commonly hold resistance at intermediate frequencies, why resistance can decline after baiting stops, and why the sickle-cell allele persists at intermediate frequency where malaria is common.
+> **The heterozygote is the best, but the population can't be made only of heterozygotes.** Overdominance is often described as selection "favoring variation," but selection here acts on individuals, not on the population's variation. Each generation, selection favors $ij$ rats. Mendelian segregation then turns a quarter of the offspring of $ij \times ij$ matings back into $ii$ and another quarter into $jj$, and those homozygotes pay their costs again. The equilibrium is the frequency where a copy of either allele pays the same average cost: an $i$ copy in rats killed by bait, a $j$ copy in rats bleeding from vitamin K deficiency. Change either cost and the balance point moves. That is why both alleles can persist in rat populations under steady warfarin baiting, why resistance can decline after baiting stops, and why the sickle-cell allele persists where malaria is common.
 
 ---
 
@@ -239,9 +239,9 @@ e. **Argue it.** A manager proposes alternating years of baiting and no baiting.
 
 *Write a briefing of about 500 words for the **Three Rivers Grain Cooperative**. The cooperative is deciding whether to keep its current warfarin program, switch to a stronger or weaker bait, or stop baiting. Address each of the following, citing your numbers.*
 
-1. **Why hasn't resistance taken over?** Explain heterozygote advantage in plain language using your fitness table, and explain why the rare allele is always favored.
+1. **Why hasn't resistance taken over?** Explain heterozygote advantage in plain language using your fitness table, and explain why each allele is favored when it is rare.
 2. **Where will resistance settle?** Report $q_{eq}$, compare it to the trapping survey, and explain what the equilibrium depends on.
 3. **How fast?** Report $\lambda$, your estimated and simulated times to equilibrium in generations and years, and explain why the approximation was off for a population that started with rare resistance.
 4. **What does the population pay?** Report the segregation load and explain why it can't be eliminated while both alleles remain.
 5. **What should the cooperative do?** Compare the weaker bait, stronger bait, and no-bait scenarios. Explain why a stronger poison increases the equilibrium frequency of resistance.
-6. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: genotype trapped rats every year to track $q$ through time; measure survival of each genotype in unbaited barns to confirm the cost of resistance; test whether heterozygote survival on bait is truly equal to $jj$; sample rats from neighboring farms to check whether migration is bringing in $i$ or $j$; test alternative poisons to which $j$ gives no protection.)
+6. **What additional data would you collect?** Give at least three suggestions and say what each would tell you. (Examples: genotype trapped rats every year to track $q$ through time; measure survival of each genotype in unbaited barns to confirm the cost of resistance; compare survival of each genotype with and without bait to test whether bait itself harms $ij$ or $jj$ rats; sample rats from neighboring farms to check whether migration is bringing in $i$ or $j$; test alternative poisons to which $j$ gives no protection.)
