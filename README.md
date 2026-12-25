@@ -87,4 +87,10 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **3.2R** | Effective Population Size | [Recitation 3.2](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation7.html) | 
 | **3.3R** | Coalescent Time | [Recitation 3.3](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation8.html) | 
 
+### Exam 3 Preparation
+
+| Exam | Topic | Solved problems |
+| :--- | :--- | :--- |
+| **3** | Solved Problems | [Exam 3](https://jcbnunez.github.io/uvm-popgen/Exam_Prep/solved_problems_17-21.html) |
+
 
