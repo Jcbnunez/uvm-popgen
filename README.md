@@ -37,7 +37,7 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 
 | Exam | Topic | Recitations |
 | :--- | :--- | :--- | 
-| **1** | Solved Problems | [Exam 1](https://github.com/Jcbnunez/uvm-popgen/blob/main/Exam_Prep/solved_problems_04-08.md) | 
+| **1** | Solved Problems | [Exam 1](https://jcbnunez.github.io/uvm-popgen/Exam_Prep/solved_problems_04-08.md) | 
 
 ---
 
