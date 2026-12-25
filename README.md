@@ -33,6 +33,12 @@ Welcome to the course notes and materials for Population Genetics. Use the sched
 | **1.2R** | Selection and Dominance | [Recitation 1.2](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation2.html) | 
 | **1.3R** | Linkage and Mutation-Selection | [Recitation 1.3](https://jcbnunez.github.io/uvm-popgen/Recitations/recitation3.html) | 
 
+### Exam 1 Preparation
+
+| Exam | Topic | Recitations |
+| :--- | :--- | :--- | 
+| **1** | Solved Problems | [Exam 1](https://github.com/Jcbnunez/uvm-popgen/blob/main/Exam_Prep/solved_problems_04-08.md) | 
+
 ---
 
 ### Lectures pt. 2
